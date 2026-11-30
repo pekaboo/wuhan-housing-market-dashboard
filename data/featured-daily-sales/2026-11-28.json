@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-29 16:09:40",
+  "generatedAt": "2026-11-30 14:49:31",
   "message": null,
   "projects": [
     {
@@ -292,7 +292,7 @@
       "projectAveragePrice": 13000.0,
       "projectDate": "2026-11-28",
       "projectId": 795364598689861,
-      "projectSoldCount": 44,
+      "projectSoldCount": 40,
       "soldCount": 2,
       "sourceSoldCount": 2
     },
@@ -490,7 +490,7 @@
       "projectAveragePrice": 15100.0,
       "projectDate": "2026-11-27",
       "projectId": 814651876638817,
-      "projectSoldCount": 74,
+      "projectSoldCount": 70,
       "soldCount": 0,
       "sourceSoldCount": null
     },
