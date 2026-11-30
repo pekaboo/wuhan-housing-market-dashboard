@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-30 14:49:31",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-30 17:16:53",
   "message": null,
   "projects": [
     {
@@ -142,7 +142,7 @@
     {
       "buildings": [
         {
-          "averagePrice": 12242.0,
+          "averagePrice": null,
           "buildName": "武汉经开23R2项目（二期）变更1",
           "buildType": "高层",
           "currentAvailableCount": 50,
@@ -153,20 +153,11 @@
             "武房开预售[2026]243号"
           ],
           "roomCount": 124,
-          "rooms": [
-            {
-              "area": 97.31,
-              "floor": "27",
-              "price": 12242.0,
-              "roomName": "2701",
-              "totalPrice": 1191269.02,
-              "unitName": "1"
-            }
-          ],
+          "rooms": [],
           "shortBuildName": "1#",
-          "soldCount": 1,
-          "totalArea": 97.31,
-          "totalPrice": 1191269.02,
+          "soldCount": 0,
+          "totalArea": 0,
+          "totalPrice": 0,
           "units": [
             "1",
             "2"
@@ -239,7 +230,7 @@
           ]
         },
         {
-          "averagePrice": 14151.0,
+          "averagePrice": null,
           "buildName": "武汉经开23R2项目（二期）变更5",
           "buildType": "小高层",
           "currentAvailableCount": 9,
@@ -250,20 +241,11 @@
             "武房开预售[2026]178号"
           ],
           "roomCount": 84,
-          "rooms": [
-            {
-              "area": 96.81,
-              "floor": "8",
-              "price": 14151.0,
-              "roomName": "801",
-              "totalPrice": 1369958.31,
-              "unitName": "1"
-            }
-          ],
+          "rooms": [],
           "shortBuildName": "5#",
-          "soldCount": 1,
-          "totalArea": 96.81,
-          "totalPrice": 1369958.31,
+          "soldCount": 0,
+          "totalArea": 0,
+          "totalPrice": 0,
           "units": [
             "1",
             "2",
@@ -293,8 +275,8 @@
       "projectDate": "2026-11-28",
       "projectId": 795364598689861,
       "projectSoldCount": 40,
-      "soldCount": 2,
-      "sourceSoldCount": 2
+      "soldCount": 0,
+      "sourceSoldCount": null
     },
     {
       "buildings": [
@@ -740,6 +722,6 @@
     }
   ],
   "status": "ok",
-  "totalSold": 2,
+  "totalSold": 0,
   "version": 1
 }
