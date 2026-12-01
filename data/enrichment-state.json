@@ -1,14 +1,14 @@
 {
   "batchSize": 0,
-  "enrichmentUpdatedAt": "2026-11-30 17:16:51",
+  "enrichmentUpdatedAt": "2026-12-01 22:52:54",
   "lastBatchProjectIds": [
     806507620348020,
     795364598689861,
     814651876638817,
     781406555324501
   ],
-  "lastRunAt": "2026-11-30 17:16:53",
-  "listUpdatedAt": "2026-11-30 17:16:53",
+  "lastRunAt": "2026-12-01 22:52:55",
+  "listUpdatedAt": "2026-12-01 22:52:55",
   "nextIndex": 97,
   "version": 1
 }
