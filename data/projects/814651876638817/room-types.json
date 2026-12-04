@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 06:16:17",
+  "generatedAt": "2026-12-04 08:11:19",
   "projectId": 814651876638817,
   "status": "complete",
   "types": [
@@ -72,23 +72,6 @@
       "buildList": [
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 2,
-          "buildId": 820234721681485,
-          "buildName": "新建居住项目（陶家岭公交停保场地块）5",
-          "buildShortName": "5#",
-          "buildType": "高层",
-          "buildTypeId": 4,
-          "evidenceId": 829351203758341,
-          "evidenceName": "武房开预售[2026]203号",
-          "floorTotal": 25,
-          "oldUnitName": "1",
-          "roomTotal": 24,
-          "soldNum": 22,
-          "unitId": 0,
-          "unitName": "1"
-        },
-        {
-          "abnormalRoomNum": 0,
           "availableRoomNum": 8,
           "buildId": 820234721681485,
           "buildName": "新建居住项目（陶家岭公交停保场地块）5",
@@ -103,6 +86,23 @@
           "soldNum": 16,
           "unitId": 0,
           "unitName": "2"
+        },
+        {
+          "abnormalRoomNum": 0,
+          "availableRoomNum": 2,
+          "buildId": 820234721681485,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）5",
+          "buildShortName": "5#",
+          "buildType": "高层",
+          "buildTypeId": 4,
+          "evidenceId": 829351203758341,
+          "evidenceName": "武房开预售[2026]203号",
+          "floorTotal": 25,
+          "oldUnitName": "1",
+          "roomTotal": 24,
+          "soldNum": 22,
+          "unitId": 0,
+          "unitName": "1"
         }
       ],
       "effectImage": null,
