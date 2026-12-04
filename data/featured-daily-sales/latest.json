@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-2",
-  "generatedAt": "2026-12-04 08:11:28",
+  "date": "2026-12-3",
+  "generatedAt": "2026-12-04 09:37:56",
   "message": null,
   "projects": [
     {
@@ -430,7 +430,7 @@
           ]
         },
         {
-          "averagePrice": null,
+          "averagePrice": 16593.020031891567,
           "buildName": "新建居住项目（陶家岭公交停保场地块）9",
           "buildType": "高层",
           "currentAvailableCount": 24,
@@ -441,11 +441,20 @@
             "武房开预售[2026]254号"
           ],
           "roomCount": 100,
-          "rooms": [],
+          "rooms": [
+            {
+              "area": 100.34,
+              "floor": "12",
+              "price": 16593.02,
+              "roomName": "1202",
+              "totalPrice": 1664943.63,
+              "unitName": "1"
+            }
+          ],
           "shortBuildName": "9#",
-          "soldCount": 0,
-          "totalArea": 0,
-          "totalPrice": 0,
+          "soldCount": 1,
+          "totalArea": 100.34,
+          "totalPrice": 1664943.63,
           "units": [
             "1"
           ]
@@ -473,8 +482,8 @@
       "projectDate": "2026-12-03",
       "projectId": 814651876638817,
       "projectSoldCount": 94,
-      "soldCount": 0,
-      "sourceSoldCount": null
+      "soldCount": 1,
+      "sourceSoldCount": 1
     },
     {
       "buildings": [
@@ -722,6 +731,6 @@
     }
   ],
   "status": "ok",
-  "totalSold": 0,
+  "totalSold": 1,
   "version": 1
 }
