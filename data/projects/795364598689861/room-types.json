@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 09:37:40",
+  "generatedAt": "2026-12-05 14:34:38",
   "projectId": 795364598689861,
   "status": "complete",
   "types": [
@@ -34,8 +34,25 @@
     },
     {
       "area": 107.0,
-      "availableRoomNum": 30,
+      "availableRoomNum": 29,
       "buildList": [
+        {
+          "abnormalRoomNum": 0,
+          "availableRoomNum": 26,
+          "buildId": 312481879474255,
+          "buildName": "武汉经开23R2项目（二期）变更1",
+          "buildShortName": "1#",
+          "buildType": "高层",
+          "buildTypeId": 4,
+          "evidenceId": 845296798081285,
+          "evidenceName": "武房开预售[2026]243号",
+          "floorTotal": 32,
+          "oldUnitName": "2",
+          "roomTotal": 31,
+          "soldNum": 5,
+          "unitId": 0,
+          "unitName": "2"
+        },
         {
           "abnormalRoomNum": 0,
           "availableRoomNum": 2,
@@ -52,23 +69,6 @@
           "soldNum": 29,
           "unitId": 0,
           "unitName": "1"
-        },
-        {
-          "abnormalRoomNum": 0,
-          "availableRoomNum": 27,
-          "buildId": 312481879474255,
-          "buildName": "武汉经开23R2项目（二期）变更1",
-          "buildShortName": "1#",
-          "buildType": "高层",
-          "buildTypeId": 4,
-          "evidenceId": 845296798081285,
-          "evidenceName": "武房开预售[2026]243号",
-          "floorTotal": 32,
-          "oldUnitName": "2",
-          "roomTotal": 31,
-          "soldNum": 4,
-          "unitId": 0,
-          "unitName": "2"
         },
         {
           "abnormalRoomNum": 0,
@@ -114,25 +114,8 @@
     },
     {
       "area": 97.0,
-      "availableRoomNum": 23,
+      "availableRoomNum": 22,
       "buildList": [
-        {
-          "abnormalRoomNum": 0,
-          "availableRoomNum": 9,
-          "buildId": 312481879474255,
-          "buildName": "武汉经开23R2项目（二期）变更1",
-          "buildShortName": "1#",
-          "buildType": "高层",
-          "buildTypeId": 4,
-          "evidenceId": 845296798081285,
-          "evidenceName": "武房开预售[2026]243号",
-          "floorTotal": 32,
-          "oldUnitName": "1",
-          "roomTotal": 31,
-          "soldNum": 22,
-          "unitId": 0,
-          "unitName": "1"
-        },
         {
           "abnormalRoomNum": 0,
           "availableRoomNum": 11,
@@ -149,6 +132,23 @@
           "soldNum": 20,
           "unitId": 0,
           "unitName": "2"
+        },
+        {
+          "abnormalRoomNum": 0,
+          "availableRoomNum": 9,
+          "buildId": 312481879474255,
+          "buildName": "武汉经开23R2项目（二期）变更1",
+          "buildShortName": "1#",
+          "buildType": "高层",
+          "buildTypeId": 4,
+          "evidenceId": 845296798081285,
+          "evidenceName": "武房开预售[2026]243号",
+          "floorTotal": 32,
+          "oldUnitName": "1",
+          "roomTotal": 31,
+          "soldNum": 22,
+          "unitId": 0,
+          "unitName": "1"
         },
         {
           "abnormalRoomNum": 0,
@@ -169,7 +169,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 3,
+          "availableRoomNum": 2,
           "buildId": 312481879474256,
           "buildName": "武汉经开23R2项目（二期）变更2",
           "buildShortName": "2#",
@@ -180,7 +180,7 @@
           "floorTotal": 32,
           "oldUnitName": "2",
           "roomTotal": 31,
-          "soldNum": 28,
+          "soldNum": 29,
           "unitId": 0,
           "unitName": "2"
         }
