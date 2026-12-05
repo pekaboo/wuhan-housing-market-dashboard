@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-3",
-  "generatedAt": "2026-12-05 14:35:07",
+  "date": "2026-12-4",
+  "generatedAt": "2026-12-05 16:39:23",
   "message": null,
   "projects": [
     {
@@ -472,7 +472,7 @@
           ]
         },
         {
-          "averagePrice": 16593.020031891567,
+          "averagePrice": null,
           "buildName": "新建居住项目（陶家岭公交停保场地块）9",
           "buildType": "高层",
           "currentAvailableCount": 24,
@@ -483,20 +483,11 @@
             "武房开预售[2026]254号"
           ],
           "roomCount": 100,
-          "rooms": [
-            {
-              "area": 100.34,
-              "floor": "12",
-              "price": 16593.02,
-              "roomName": "1202",
-              "totalPrice": 1664943.63,
-              "unitName": "1"
-            }
-          ],
+          "rooms": [],
           "shortBuildName": "9#",
-          "soldCount": 1,
-          "totalArea": 100.34,
-          "totalPrice": 1664943.63,
+          "soldCount": 0,
+          "totalArea": 0,
+          "totalPrice": 0,
           "units": [
             "1"
           ]
@@ -524,8 +515,8 @@
       "projectDate": "2026-12-05",
       "projectId": 814651876638817,
       "projectSoldCount": 94,
-      "soldCount": 1,
-      "sourceSoldCount": 1
+      "soldCount": 0,
+      "sourceSoldCount": null
     },
     {
       "buildings": [
@@ -703,7 +694,7 @@
           ]
         },
         {
-          "averagePrice": null,
+          "averagePrice": 16111.110007692845,
           "buildName": "新建居住、防护绿地项目（光霞村K6地块）（变更）8",
           "buildType": "小高层",
           "currentAvailableCount": 24,
@@ -714,11 +705,20 @@
             "武房开预售[2026]226号"
           ],
           "roomCount": 56,
-          "rooms": [],
+          "rooms": [
+            {
+              "area": 142.99,
+              "floor": "5",
+              "price": 16111.11,
+              "roomName": "502",
+              "totalPrice": 2303727.62,
+              "unitName": "2"
+            }
+          ],
           "shortBuildName": "8#",
-          "soldCount": 0,
-          "totalArea": 0,
-          "totalPrice": 0,
+          "soldCount": 1,
+          "totalArea": 142.99,
+          "totalPrice": 2303727.62,
           "units": [
             "1",
             "2"
@@ -768,8 +768,8 @@
       "projectDate": "2026-12-05",
       "projectId": 781406555324501,
       "projectSoldCount": 17,
-      "soldCount": 0,
-      "sourceSoldCount": null
+      "soldCount": 1,
+      "sourceSoldCount": 1
     }
   ],
   "status": "ok",
