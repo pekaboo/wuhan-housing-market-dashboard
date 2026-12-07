@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06 16:25:12",
+  "generatedAt": "2026-12-07 14:49:20",
   "projectId": 795364598689861,
   "status": "complete",
   "types": [
@@ -114,7 +114,7 @@
     },
     {
       "area": 97.0,
-      "availableRoomNum": 22,
+      "availableRoomNum": 21,
       "buildList": [
         {
           "abnormalRoomNum": 0,
@@ -169,7 +169,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 2,
+          "availableRoomNum": 1,
           "buildId": 312481879474256,
           "buildName": "武汉经开23R2项目（二期）变更2",
           "buildShortName": "2#",
@@ -180,7 +180,7 @@
           "floorTotal": 32,
           "oldUnitName": "2",
           "roomTotal": 31,
-          "soldNum": 29,
+          "soldNum": 30,
           "unitId": 0,
           "unitName": "2"
         }
