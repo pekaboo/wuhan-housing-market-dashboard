@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-13 20:08:17",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13 22:01:20",
   "message": null,
   "projects": [
     {
@@ -142,7 +142,7 @@
     {
       "buildings": [
         {
-          "averagePrice": 13359.0,
+          "averagePrice": null,
           "buildName": "武汉经开23R2项目（二期）变更1",
           "buildType": "高层",
           "currentAvailableCount": 45,
@@ -153,20 +153,11 @@
             "武房开预售[2026]243号"
           ],
           "roomCount": 124,
-          "rooms": [
-            {
-              "area": 107.96,
-              "floor": "11",
-              "price": 13359.0,
-              "roomName": "1101",
-              "totalPrice": 1442237.64,
-              "unitName": "2"
-            }
-          ],
+          "rooms": [],
           "shortBuildName": "1#",
-          "soldCount": 1,
-          "totalArea": 107.96,
-          "totalPrice": 1442237.64,
+          "soldCount": 0,
+          "totalArea": 0,
+          "totalPrice": 0,
           "units": [
             "1",
             "2"
@@ -195,7 +186,7 @@
           ]
         },
         {
-          "averagePrice": 13748.0,
+          "averagePrice": null,
           "buildName": "武汉经开23R2项目（二期）变更3",
           "buildType": "高层",
           "currentAvailableCount": 20,
@@ -206,26 +197,17 @@
             "武房开预售[2026]179号"
           ],
           "roomCount": 60,
-          "rooms": [
-            {
-              "area": 133.17,
-              "floor": "8",
-              "price": 13748.0,
-              "roomName": "801",
-              "totalPrice": 1830821.16,
-              "unitName": "1"
-            }
-          ],
+          "rooms": [],
           "shortBuildName": "3#",
-          "soldCount": 1,
-          "totalArea": 133.17,
-          "totalPrice": 1830821.16,
+          "soldCount": 0,
+          "totalArea": 0,
+          "totalPrice": 0,
           "units": [
             "1"
           ]
         },
         {
-          "averagePrice": null,
+          "averagePrice": 13806.229987557032,
           "buildName": "武汉经开23R2项目（二期）变更4",
           "buildType": "小高层",
           "currentAvailableCount": 86,
@@ -236,11 +218,20 @@
             "武房开预售[2026]378号"
           ],
           "roomCount": 96,
-          "rooms": [],
+          "rooms": [
+            {
+              "area": 96.44,
+              "floor": "13",
+              "price": 13806.23,
+              "roomName": "1302",
+              "totalPrice": 1331472.82,
+              "unitName": "2"
+            }
+          ],
           "shortBuildName": "4#",
-          "soldCount": 0,
-          "totalArea": 0,
-          "totalPrice": 0,
+          "soldCount": 1,
+          "totalArea": 96.44,
+          "totalPrice": 1331472.82,
           "units": [
             "1",
             "2",
@@ -293,8 +284,8 @@
       "projectDate": "2026-12-13",
       "projectId": 795364598689861,
       "projectSoldCount": 38,
-      "soldCount": 2,
-      "sourceSoldCount": 2
+      "soldCount": 1,
+      "sourceSoldCount": 1
     },
     {
       "buildings": [
@@ -383,7 +374,7 @@
           ]
         },
         {
-          "averagePrice": 14220.930044052864,
+          "averagePrice": 13992.675,
           "buildName": "新建居住项目（陶家岭公交停保场地块）2",
           "buildType": null,
           "currentAvailableCount": 115,
@@ -396,18 +387,26 @@
           "roomCount": 124,
           "rooms": [
             {
-              "area": 113.5,
-              "floor": "3",
-              "price": 14220.93,
-              "roomName": "304",
-              "totalPrice": 1614075.56,
+              "area": 101.2,
+              "floor": "2",
+              "price": 13590.0,
+              "roomName": "203",
+              "totalPrice": 1375308.0,
+              "unitName": "1"
+            },
+            {
+              "area": 101.2,
+              "floor": "4",
+              "price": 14395.35,
+              "roomName": "403",
+              "totalPrice": 1456809.42,
               "unitName": "1"
             }
           ],
           "shortBuildName": "2#",
-          "soldCount": 1,
-          "totalArea": 113.5,
-          "totalPrice": 1614075.56,
+          "soldCount": 2,
+          "totalArea": 202.4,
+          "totalPrice": 2832117.42,
           "units": [
             "1"
           ]
@@ -457,7 +456,7 @@
           ]
         },
         {
-          "averagePrice": 17593.025010150224,
+          "averagePrice": 16344.959994586545,
           "buildName": "新建居住项目（陶家岭公交停保场地块）7",
           "buildType": null,
           "currentAvailableCount": 36,
@@ -471,31 +470,39 @@
           "rooms": [
             {
               "area": 123.15,
-              "floor": "15",
-              "price": 17186.05,
-              "roomName": "1502",
-              "totalPrice": 2116462.06,
+              "floor": "4",
+              "price": 15139.54,
+              "roomName": "402",
+              "totalPrice": 1864434.35,
               "unitName": "1"
             },
             {
               "area": 123.15,
-              "floor": "20",
-              "price": 18000.0,
-              "roomName": "2001",
-              "totalPrice": 2216700.0,
+              "floor": "7",
+              "price": 16418.6,
+              "roomName": "702",
+              "totalPrice": 2021950.59,
+              "unitName": "1"
+            },
+            {
+              "area": 123.15,
+              "floor": "21",
+              "price": 17476.74,
+              "roomName": "2102",
+              "totalPrice": 2152260.53,
               "unitName": "1"
             }
           ],
           "shortBuildName": "7#",
-          "soldCount": 2,
-          "totalArea": 246.3,
-          "totalPrice": 4333162.0600000005,
+          "soldCount": 3,
+          "totalArea": 369.45000000000005,
+          "totalPrice": 6038645.47,
           "units": [
             "1"
           ]
         },
         {
-          "averagePrice": null,
+          "averagePrice": 17155.170006178832,
           "buildName": "新建居住项目（陶家岭公交停保场地块）8",
           "buildType": "高层",
           "currentAvailableCount": 35,
@@ -506,17 +513,26 @@
             "武房开预售[2026]244号"
           ],
           "roomCount": 128,
-          "rooms": [],
+          "rooms": [
+            {
+              "area": 113.29,
+              "floor": "24",
+              "price": 17155.17,
+              "roomName": "2401",
+              "totalPrice": 1943509.21,
+              "unitName": "1"
+            }
+          ],
           "shortBuildName": "8#",
-          "soldCount": 0,
-          "totalArea": 0,
-          "totalPrice": 0,
+          "soldCount": 1,
+          "totalArea": 113.29,
+          "totalPrice": 1943509.21,
           "units": [
             "1"
           ]
         },
         {
-          "averagePrice": null,
+          "averagePrice": 16600.070969876237,
           "buildName": "新建居住项目（陶家岭公交停保场地块）9",
           "buildType": "高层",
           "currentAvailableCount": 9,
@@ -527,11 +543,52 @@
             "武房开预售[2026]254号"
           ],
           "roomCount": 100,
-          "rooms": [],
+          "rooms": [
+            {
+              "area": 100.34,
+              "floor": "14",
+              "price": 16476.75,
+              "roomName": "1402",
+              "totalPrice": 1653277.1,
+              "unitName": "1"
+            },
+            {
+              "area": 112.52,
+              "floor": "17",
+              "price": 17465.11,
+              "roomName": "1701",
+              "totalPrice": 1965174.18,
+              "unitName": "1"
+            },
+            {
+              "area": 100.34,
+              "floor": "17",
+              "price": 16767.44,
+              "roomName": "1702",
+              "totalPrice": 1682444.93,
+              "unitName": "1"
+            },
+            {
+              "area": 100.34,
+              "floor": "17",
+              "price": 16651.17,
+              "roomName": "1703",
+              "totalPrice": 1670778.4,
+              "unitName": "1"
+            },
+            {
+              "area": 100.34,
+              "floor": "25",
+              "price": 15534.88,
+              "roomName": "2502",
+              "totalPrice": 1558769.86,
+              "unitName": "1"
+            }
+          ],
           "shortBuildName": "9#",
-          "soldCount": 0,
-          "totalArea": 0,
-          "totalPrice": 0,
+          "soldCount": 5,
+          "totalArea": 513.88,
+          "totalPrice": 8530444.47,
           "units": [
             "1"
           ]
@@ -559,8 +616,8 @@
       "projectDate": "2026-12-13",
       "projectId": 814651876638817,
       "projectSoldCount": 112,
-      "soldCount": 3,
-      "sourceSoldCount": 3
+      "soldCount": 11,
+      "sourceSoldCount": 11
     },
     {
       "buildings": [
@@ -622,6 +679,28 @@
           "roomCount": 54,
           "rooms": [],
           "shortBuildName": "3#",
+          "soldCount": 0,
+          "totalArea": 0,
+          "totalPrice": 0,
+          "units": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "averagePrice": null,
+          "buildName": "4号楼",
+          "buildType": null,
+          "currentAvailableCount": 3,
+          "currentSoldCount": 96,
+          "floorTotal": 17,
+          "officialBuildName": "4号楼",
+          "presaleCertificates": [
+            "武房开预售[2026]122号"
+          ],
+          "roomCount": 99,
+          "rooms": [],
+          "shortBuildName": "4#",
           "soldCount": 0,
           "totalArea": 0,
           "totalPrice": 0,
@@ -695,7 +774,7 @@
           ]
         },
         {
-          "averagePrice": null,
+          "averagePrice": 17176.839996826908,
           "buildName": "新建居住、防护绿地项目（光霞村K6地块）（变更）10",
           "buildType": "小高层",
           "currentAvailableCount": 3,
@@ -706,44 +785,22 @@
             "武房开预售[2026]237号"
           ],
           "roomCount": 45,
-          "rooms": [],
-          "shortBuildName": "10#",
-          "soldCount": 0,
-          "totalArea": 0,
-          "totalPrice": 0,
-          "units": [
-            "1"
-          ]
-        },
-        {
-          "averagePrice": 17191.630025004808,
-          "buildName": "新建居住、防护绿地项目（光霞村K6地块）（变更）4",
-          "buildType": null,
-          "currentAvailableCount": 3,
-          "currentSoldCount": 96,
-          "floorTotal": 17,
-          "officialBuildName": "4号楼",
-          "presaleCertificates": [
-            "武房开预售[2026]122号"
-          ],
-          "roomCount": 99,
           "rooms": [
             {
-              "area": 103.98,
+              "area": 126.06,
               "floor": "14",
-              "price": 17191.63,
-              "roomName": "1401",
-              "totalPrice": 1787585.69,
-              "unitName": "2"
+              "price": 17176.84,
+              "roomName": "1403",
+              "totalPrice": 2165312.45,
+              "unitName": "1"
             }
           ],
-          "shortBuildName": "4#",
+          "shortBuildName": "10#",
           "soldCount": 1,
-          "totalArea": 103.98,
-          "totalPrice": 1787585.69,
+          "totalArea": 126.06,
+          "totalPrice": 2165312.45,
           "units": [
-            "1",
-            "2"
+            "1"
           ]
         },
         {
@@ -817,6 +874,6 @@
     }
   ],
   "status": "ok",
-  "totalSold": 6,
+  "totalSold": 13,
   "version": 1
 }
