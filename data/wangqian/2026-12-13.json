@@ -1,0 +1,3072 @@
+{
+  "date": "2026-12-13",
+  "list": [
+    {
+      "allRoomList": [],
+      "id": 822311022649413,
+      "name": "湖北科投·宜居有嘉",
+      "roomList": [
+        {
+          "area": 90.44,
+          "buildId": 848899842941189,
+          "buildName": "居住项目（P（2024）114、162、163号）一期1",
+          "floor": "2",
+          "id": 848900362531086,
+          "price": 14262.5,
+          "roomName": "203",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 1289900.5,
+          "unitName": "1"
+        },
+        {
+          "area": 113.94,
+          "buildId": 848899842941189,
+          "buildName": "居住项目（P（2024）114、162、163号）一期1",
+          "floor": "24",
+          "id": 848900362539271,
+          "price": 15737.5,
+          "roomName": "2404",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 1793130.75,
+          "unitName": "1"
+        },
+        {
+          "area": 114.32,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "7",
+          "id": 848900383723839,
+          "price": 15647.0,
+          "roomName": "701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1788765.04,
+          "unitName": "1"
+        },
+        {
+          "area": 89.46,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "7",
+          "id": 848900383727877,
+          "price": 15153.0,
+          "roomName": "702",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1355587.38,
+          "unitName": "1"
+        },
+        {
+          "area": 89.46,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "8",
+          "id": 848900383727882,
+          "price": 15202.0,
+          "roomName": "802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1359970.92,
+          "unitName": "1"
+        },
+        {
+          "area": 90.74,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "8",
+          "id": 848900383727883,
+          "price": 15079.0,
+          "roomName": "803",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1368268.46,
+          "unitName": "1"
+        },
+        {
+          "area": 114.32,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "9",
+          "id": 848900383727886,
+          "price": 15746.0,
+          "roomName": "901",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1800082.72,
+          "unitName": "1"
+        },
+        {
+          "area": 90.74,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "10",
+          "id": 848900383727893,
+          "price": 15178.0,
+          "roomName": "1003",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1377251.72,
+          "unitName": "1"
+        },
+        {
+          "area": 90.74,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "11",
+          "id": 848900383727898,
+          "price": 15227.0,
+          "roomName": "1103",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1381697.98,
+          "unitName": "1"
+        },
+        {
+          "area": 114.32,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "14",
+          "id": 848900383727914,
+          "price": 15943.0,
+          "roomName": "1404",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1822603.76,
+          "unitName": "1"
+        },
+        {
+          "area": 90.74,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "19",
+          "id": 848900383731975,
+          "price": 15585.0,
+          "roomName": "1903",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1414182.9,
+          "unitName": "1"
+        },
+        {
+          "area": 114.32,
+          "buildId": 848899842965765,
+          "buildName": "居住项目（P（2024）114、162、163号）一期2",
+          "floor": "22",
+          "id": 848900383723804,
+          "price": 16054.0,
+          "roomName": "2201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1835293.28,
+          "unitName": "1"
+        },
+        {
+          "area": 128.24,
+          "buildId": 848899842973957,
+          "buildName": "居住项目（P（2024）114、162、163号）一期3",
+          "floor": "3",
+          "id": 848900390904106,
+          "price": 15887.5,
+          "roomName": "302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 2037413.0,
+          "unitName": "1"
+        },
+        {
+          "area": 128.24,
+          "buildId": 848899842973957,
+          "buildName": "居住项目（P（2024）114、162、163号）一期3",
+          "floor": "5",
+          "id": 848900390904112,
+          "price": 15925.0,
+          "roomName": "502",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 2042222.0,
+          "unitName": "1"
+        },
+        {
+          "area": 90.0,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "3",
+          "id": 848900412768551,
+          "price": 14821.43,
+          "roomName": "303",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1333928.7,
+          "unitName": "1"
+        },
+        {
+          "area": 88.74,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "4",
+          "id": 848900412768560,
+          "price": 14821.43,
+          "roomName": "402",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1315253.7,
+          "unitName": "1"
+        },
+        {
+          "area": 90.0,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "4",
+          "id": 848900412768561,
+          "price": 14702.38,
+          "roomName": "403",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1323214.2,
+          "unitName": "1"
+        },
+        {
+          "area": 90.0,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "6",
+          "id": 848900412768571,
+          "price": 15107.14,
+          "roomName": "603",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1359642.6,
+          "unitName": "1"
+        },
+        {
+          "area": 90.0,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "9",
+          "id": 848900412772623,
+          "price": 15250.0,
+          "roomName": "903",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1372500.0,
+          "unitName": "1"
+        },
+        {
+          "area": 113.39,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "12",
+          "id": 848900412768554,
+          "price": 15988.09,
+          "roomName": "1201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1812889.53,
+          "unitName": "1"
+        },
+        {
+          "area": 113.39,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "14",
+          "id": 848900412764450,
+          "price": 15797.62,
+          "roomName": "1404",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1791292.13,
+          "unitName": "1"
+        },
+        {
+          "area": 90.0,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "16",
+          "id": 848900412764459,
+          "price": 15535.71,
+          "roomName": "1603",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1398213.9,
+          "unitName": "1"
+        },
+        {
+          "area": 113.39,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "17",
+          "id": 848900412764462,
+          "price": 16178.57,
+          "roomName": "1701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1834488.05,
+          "unitName": "1"
+        },
+        {
+          "area": 113.39,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "17",
+          "id": 848900412764465,
+          "price": 16178.57,
+          "roomName": "1704",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1834488.05,
+          "unitName": "1"
+        },
+        {
+          "area": 113.39,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "21",
+          "id": 848900412768522,
+          "price": 16130.96,
+          "roomName": "2104",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1829089.55,
+          "unitName": "1"
+        },
+        {
+          "area": 90.0,
+          "buildId": 848899842986245,
+          "buildName": "居住项目（P（2024）114、162、163号）一期4",
+          "floor": "24",
+          "id": 848900412768536,
+          "price": 15321.43,
+          "roomName": "2403",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1378928.7,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 26
+    },
+    {
+      "allRoomList": [],
+      "id": 814651876638817,
+      "name": "邦泰悦九章",
+      "roomList": [
+        {
+          "area": 113.5,
+          "buildId": 820234721681482,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）2",
+          "floor": "3",
+          "id": 820235976786011,
+          "price": 15360.47,
+          "roomName": "301",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1743413.35,
+          "unitName": "1"
+        },
+        {
+          "area": 130.94,
+          "buildId": 820234721685573,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）6",
+          "floor": "6",
+          "id": 820236938866773,
+          "price": 18267.44,
+          "roomName": "601",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 2391938.59,
+          "unitName": "1"
+        },
+        {
+          "area": 123.15,
+          "buildId": 820234721685574,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）7",
+          "floor": "11",
+          "id": 820237069811796,
+          "price": 16720.93,
+          "roomName": "1102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2059182.53,
+          "unitName": "1"
+        },
+        {
+          "area": 123.15,
+          "buildId": 820234721685574,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）7",
+          "floor": "19",
+          "id": 820237069811819,
+          "price": 18058.14,
+          "roomName": "1901",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2223859.94,
+          "unitName": "1"
+        },
+        {
+          "area": 123.15,
+          "buildId": 820234721685574,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）7",
+          "floor": "19",
+          "id": 820237069811820,
+          "price": 17593.02,
+          "roomName": "1902",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2166580.41,
+          "unitName": "1"
+        },
+        {
+          "area": 113.29,
+          "buildId": 820234721685575,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）8",
+          "floor": "21",
+          "id": 820239731814480,
+          "price": 17431.04,
+          "roomName": "2101",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 1974762.52,
+          "unitName": "1"
+        },
+        {
+          "area": 101.02,
+          "buildId": 820234721685575,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）8",
+          "floor": "28",
+          "id": 820239731814512,
+          "price": 16306.9,
+          "roomName": "2803",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 1647323.04,
+          "unitName": "1"
+        },
+        {
+          "area": 100.34,
+          "buildId": 820234721685576,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）9",
+          "floor": "19",
+          "id": 820239740125287,
+          "price": 16534.88,
+          "roomName": "1903",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "9#",
+          "totalPrice": 1659109.86,
+          "unitName": "1"
+        },
+        {
+          "area": 112.52,
+          "buildId": 820234721685576,
+          "buildName": "新建居住项目（陶家岭公交停保场地块）9",
+          "floor": "25",
+          "id": 820239740129355,
+          "price": 15767.44,
+          "roomName": "2504",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "9#",
+          "totalPrice": 1774152.35,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 9
+    },
+    {
+      "allRoomList": [],
+      "id": 817481484128348,
+      "name": "地铁·三阳星曜",
+      "roomList": [
+        {
+          "area": 148.2,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "10",
+          "id": 830155377144069,
+          "price": 26263.83,
+          "roomName": "1001",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3892299.61,
+          "unitName": "2"
+        },
+        {
+          "area": 115.68,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "12",
+          "id": 830155377144078,
+          "price": 26028.53,
+          "roomName": "1202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3010980.35,
+          "unitName": "2"
+        },
+        {
+          "area": 146.34,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "12",
+          "id": 830155377144079,
+          "price": 26028.53,
+          "roomName": "1203",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3809015.08,
+          "unitName": "2"
+        },
+        {
+          "area": 148.2,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "15",
+          "id": 830155377144085,
+          "price": 26499.12,
+          "roomName": "1501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3927169.58,
+          "unitName": "2"
+        },
+        {
+          "area": 148.2,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "17",
+          "id": 830155377144093,
+          "price": 26616.77,
+          "roomName": "1701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3944605.31,
+          "unitName": "2"
+        },
+        {
+          "area": 148.2,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "20",
+          "id": 830155377144105,
+          "price": 26969.71,
+          "roomName": "2001",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3996911.02,
+          "unitName": "2"
+        },
+        {
+          "area": 148.2,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "22",
+          "id": 830155377144113,
+          "price": 27205.0,
+          "roomName": "2201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 4031781.0,
+          "unitName": "2"
+        },
+        {
+          "area": 146.34,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "31",
+          "id": 830155377139975,
+          "price": 28028.53,
+          "roomName": "3103",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 4101695.08,
+          "unitName": "2"
+        },
+        {
+          "area": 148.2,
+          "buildId": 830143821553925,
+          "buildName": "新建居住、商业、商务项目（一期、二期）1",
+          "floor": "32",
+          "id": 830155377139985,
+          "price": 28440.3,
+          "roomName": "3201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 4214852.46,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 9
+    },
+    {
+      "allRoomList": [],
+      "id": 777681188491333,
+      "name": "光谷交通大家玖宸",
+      "roomList": [
+        {
+          "area": 165.55,
+          "buildId": 780608198578249,
+          "buildName": "居住项目（ P（2024）039号）13",
+          "floor": "1-2",
+          "id": 780608297898060,
+          "price": 27431.0,
+          "roomName": "1-201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 4541202.05,
+          "unitName": "2"
+        },
+        {
+          "area": 145.03,
+          "buildId": 780608198586440,
+          "buildName": "居住项目（ P（2024）039号）7",
+          "floor": "13",
+          "id": 780608425693302,
+          "price": 15394.0,
+          "roomName": "1301",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2232591.82,
+          "unitName": "1"
+        },
+        {
+          "area": 145.03,
+          "buildId": 780608198586440,
+          "buildName": "居住项目（ P（2024）039号）7",
+          "floor": "17",
+          "id": 780608425693263,
+          "price": 15644.0,
+          "roomName": "1701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2268849.32,
+          "unitName": "1"
+        },
+        {
+          "area": 145.03,
+          "buildId": 780608198586440,
+          "buildName": "居住项目（ P（2024）039号）7",
+          "floor": "17",
+          "id": 780608425693264,
+          "price": 15394.0,
+          "roomName": "1702",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2232591.82,
+          "unitName": "1"
+        },
+        {
+          "area": 145.03,
+          "buildId": 780608198586440,
+          "buildName": "居住项目（ P（2024）039号）7",
+          "floor": "21",
+          "id": 780608425693284,
+          "price": 15206.0,
+          "roomName": "2101",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2205326.18,
+          "unitName": "1"
+        },
+        {
+          "area": 146.6,
+          "buildId": 780608198586440,
+          "buildName": "居住项目（ P（2024）039号）7",
+          "floor": "22",
+          "id": 780608425693299,
+          "price": 15581.0,
+          "roomName": "2201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2284174.6,
+          "unitName": "1"
+        },
+        {
+          "area": 146.6,
+          "buildId": 780608198586440,
+          "buildName": "居住项目（ P（2024）039号）7",
+          "floor": "22",
+          "id": 780608425693300,
+          "price": 15331.0,
+          "roomName": "2202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2247524.6,
+          "unitName": "1"
+        },
+        {
+          "area": 167.53,
+          "buildId": 780608198582345,
+          "buildName": "居住项目（ P（2024）039号）18",
+          "floor": "1-2",
+          "id": 780608338001990,
+          "price": 28716.0,
+          "roomName": "1-201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "18#",
+          "totalPrice": 4810791.48,
+          "unitName": "1"
+        },
+        {
+          "area": 175.08,
+          "buildId": 780608198582345,
+          "buildName": "居住项目（ P（2024）039号）18",
+          "floor": "3-4",
+          "id": 780608338001993,
+          "price": 26363.0,
+          "roomName": "3-401",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "18#",
+          "totalPrice": 4615634.04,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 9
+    },
+    {
+      "allRoomList": [],
+      "id": 786049071812689,
+      "name": "光谷润璟",
+      "roomList": [
+        {
+          "area": 126.6,
+          "buildId": 859870694482182,
+          "buildName": "居住项目（P（2025）170号）二期13",
+          "floor": "6",
+          "id": 859870763151667,
+          "price": 22850.52,
+          "roomName": "601",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 2892875.83,
+          "unitName": "1"
+        },
+        {
+          "area": 98.4,
+          "buildId": 859870694482182,
+          "buildName": "居住项目（P（2025）170号）二期13",
+          "floor": "12",
+          "id": 859870763147537,
+          "price": 21593.27,
+          "roomName": "1203",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 2124777.77,
+          "unitName": "1"
+        },
+        {
+          "area": 126.6,
+          "buildId": 859870694482182,
+          "buildName": "居住项目（P（2025）170号）二期13",
+          "floor": "15",
+          "id": 859870763147550,
+          "price": 23227.69,
+          "roomName": "1501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 2940625.55,
+          "unitName": "1"
+        },
+        {
+          "area": 126.6,
+          "buildId": 859870694482182,
+          "buildName": "居住项目（P（2025）170号）二期13",
+          "floor": "24",
+          "id": 859870763151632,
+          "price": 22724.79,
+          "roomName": "2401",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 2876958.41,
+          "unitName": "1"
+        },
+        {
+          "area": 126.6,
+          "buildId": 859870694482182,
+          "buildName": "居住项目（P（2025）170号）二期13",
+          "floor": "25",
+          "id": 859870763151637,
+          "price": 22599.07,
+          "roomName": "2501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 2861042.26,
+          "unitName": "1"
+        },
+        {
+          "area": 108.44,
+          "buildId": 859870694482183,
+          "buildName": "居住项目（P（2025）170号）二期14",
+          "floor": "16",
+          "id": 859870781145353,
+          "price": 22148.97,
+          "roomName": "1603",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "14#",
+          "totalPrice": 2401834.31,
+          "unitName": "1"
+        },
+        {
+          "area": 108.44,
+          "buildId": 859870694482183,
+          "buildName": "居住项目（P（2025）170号）二期14",
+          "floor": "24",
+          "id": 859870781145393,
+          "price": 21520.34,
+          "roomName": "2403",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "14#",
+          "totalPrice": 2333665.67,
+          "unitName": "1"
+        },
+        {
+          "area": 108.44,
+          "buildId": 859870694482183,
+          "buildName": "居住项目（P（2025）170号）二期14",
+          "floor": "25",
+          "id": 859870781145398,
+          "price": 21394.62,
+          "roomName": "2503",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "14#",
+          "totalPrice": 2320032.59,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 8
+    },
+    {
+      "allRoomList": [],
+      "id": 671258612068421,
+      "name": "华侨城·天荟",
+      "roomList": [
+        {
+          "area": 106.53,
+          "buildId": 685762723754058,
+          "buildName": "东湖新城149地块项目（一期）6",
+          "floor": "11",
+          "id": 693244039131209,
+          "price": 11275.12,
+          "roomName": "1102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 1201138.53,
+          "unitName": "1"
+        },
+        {
+          "area": 138.17,
+          "buildId": 685762723754054,
+          "buildName": "东湖新城149地块项目（一期）2",
+          "floor": "17",
+          "id": 685765926060126,
+          "price": 11817.59,
+          "roomName": "1701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1632836.41,
+          "unitName": "1"
+        },
+        {
+          "area": 138.33,
+          "buildId": 685762723754054,
+          "buildName": "东湖新城149地块项目（一期）2",
+          "floor": "38",
+          "id": 685765926056036,
+          "price": 13267.59,
+          "roomName": "3802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1835305.72,
+          "unitName": "1"
+        },
+        {
+          "area": 128.03,
+          "buildId": 685762723754059,
+          "buildName": "东湖新城149地块项目（一期）7",
+          "floor": "4",
+          "id": 693244040724581,
+          "price": 11304.65,
+          "roomName": "404",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 1447334.34,
+          "unitName": "1"
+        },
+        {
+          "area": 128.03,
+          "buildId": 685762723754059,
+          "buildName": "东湖新城149地块项目（一期）7",
+          "floor": "27",
+          "id": 693244040732767,
+          "price": 12504.65,
+          "roomName": "2704",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 1600970.34,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 5
+    },
+    {
+      "allRoomList": [],
+      "id": 723709345103941,
+      "name": "城投·红树林",
+      "roomList": [
+        {
+          "area": 126.24,
+          "buildId": 750885343641671,
+          "buildName": "新建居住、九年一贯制学校项目(一期)3",
+          "floor": "39",
+          "id": 750885468426357,
+          "price": 19460.0,
+          "roomName": "3905",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 2456630.4,
+          "unitName": "1"
+        },
+        {
+          "area": 109.15,
+          "buildId": 802930617274443,
+          "buildName": "新建居住、九年一贯制学校项目(二期)7",
+          "floor": "7",
+          "id": 802933563756618,
+          "price": 18592.0,
+          "roomName": "702",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2029316.8,
+          "unitName": "1"
+        },
+        {
+          "area": 121.82,
+          "buildId": 802930617274443,
+          "buildName": "新建居住、九年一贯制学校项目(二期)7",
+          "floor": "23",
+          "id": 802933563764853,
+          "price": 19732.0,
+          "roomName": "2303",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2403752.24,
+          "unitName": "2"
+        },
+        {
+          "area": 108.07,
+          "buildId": 802930617274442,
+          "buildName": "新建居住、九年一贯制学校项目(二期)6",
+          "floor": "19",
+          "id": 802933554376796,
+          "price": 19363.0,
+          "roomName": "1902",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 2092559.41,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 4
+    },
+    {
+      "allRoomList": [],
+      "id": 329239308886108,
+      "name": "华侨城红坊",
+      "roomList": [
+        {
+          "area": 130.66,
+          "buildId": 696396908449862,
+          "buildName": "新建居住用地、防护绿地（青山滨江东片11街坊）二期11",
+          "floor": "5",
+          "id": 696396940968015,
+          "price": 18426.17,
+          "roomName": "501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "11#",
+          "totalPrice": 2407563.37,
+          "unitName": "1"
+        },
+        {
+          "area": 130.82,
+          "buildId": 696396908449875,
+          "buildName": "新建居住用地、防护绿地（青山滨江东片11街坊）二期9",
+          "floor": "6",
+          "id": 696397063503957,
+          "price": 19488.49,
+          "roomName": "601",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "9#",
+          "totalPrice": 2549484.26,
+          "unitName": "1"
+        },
+        {
+          "area": 128.07,
+          "buildId": 696396908449875,
+          "buildName": "新建居住用地、防护绿地（青山滨江东片11街坊）二期9",
+          "floor": "7",
+          "id": 696397063503996,
+          "price": 18135.55,
+          "roomName": "701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "9#",
+          "totalPrice": 2322619.89,
+          "unitName": "2"
+        },
+        {
+          "area": 128.07,
+          "buildId": 696396908449875,
+          "buildName": "新建居住用地、防护绿地（青山滨江东片11街坊）二期9",
+          "floor": "8",
+          "id": 696397063503978,
+          "price": 18312.02,
+          "roomName": "801",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "9#",
+          "totalPrice": 2345220.4,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 4
+    },
+    {
+      "allRoomList": [],
+      "id": 334501106552909,
+      "name": "国博城·清樾水岸",
+      "roomList": [
+        {
+          "area": 143.46,
+          "buildId": 462473061494853,
+          "buildName": "新建居住项目（国博D12地块）1",
+          "floor": "11",
+          "id": 462474831646795,
+          "price": 18105.0,
+          "roomName": "1102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "D121#",
+          "totalPrice": 2597343.3,
+          "unitName": "2"
+        },
+        {
+          "area": 99.18,
+          "buildId": 794412551237707,
+          "buildName": "新建公共设施与居住项目（国博A9地块）（西区）3",
+          "floor": "23",
+          "id": 794412697526395,
+          "price": 14723.7,
+          "roomName": "2303",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 1460296.57,
+          "unitName": "1"
+        },
+        {
+          "area": 99.18,
+          "buildId": 794412551237707,
+          "buildName": "新建公共设施与居住项目（国博A9地块）（西区）3",
+          "floor": "26",
+          "id": 794412697530446,
+          "price": 14523.7,
+          "roomName": "2602",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 1440460.57,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 334501106552917,
+      "name": "大华公园城市",
+      "roomList": [
+        {
+          "area": 105.81,
+          "buildId": 530763282911301,
+          "buildName": "新建居住、公园绿地项目（大华公园城市）二期一组团2-8号楼、S5号楼",
+          "floor": "1",
+          "id": 530769679286343,
+          "price": 9342.0,
+          "roomName": "102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 988477.02,
+          "unitName": "1"
+        },
+        {
+          "area": 105.89,
+          "buildId": 631623668494408,
+          "buildName": "新建居住、公园绿地项目（大华公园城市）二期一组团2-4号楼、S2号楼、S3号楼",
+          "floor": "11",
+          "id": 631624351293537,
+          "price": 8738.0,
+          "roomName": "1101",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 925266.82,
+          "unitName": "2"
+        },
+        {
+          "area": 96.51,
+          "buildId": 631623668494408,
+          "buildName": "新建居住、公园绿地项目（大华公园城市）二期一组团2-4号楼、S2号楼、S3号楼",
+          "floor": "2",
+          "id": 631624351293565,
+          "price": 8438.0,
+          "roomName": "202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 814351.38,
+          "unitName": "3"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 660352220004426,
+      "name": "光谷交通招商天青府",
+      "roomList": [
+        {
+          "area": 153.63,
+          "buildId": 714080668954693,
+          "buildName": "居住项目（P(2023)059号）一期4",
+          "floor": "20",
+          "id": 714081003761734,
+          "price": 20675.0,
+          "roomName": "2002",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 3176300.25,
+          "unitName": "1"
+        },
+        {
+          "area": 153.63,
+          "buildId": 714080668954693,
+          "buildName": "居住项目（P(2023)059号）一期4",
+          "floor": "21",
+          "id": 714081003761737,
+          "price": 20175.0,
+          "roomName": "2102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 3099485.25,
+          "unitName": "1"
+        },
+        {
+          "area": 153.63,
+          "buildId": 714080668954693,
+          "buildName": "居住项目（P(2023)059号）一期4",
+          "floor": "22",
+          "id": 714081003761740,
+          "price": 20475.0,
+          "roomName": "2202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 3145574.25,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 744657910632517,
+      "name": "光谷地产·珞喻首府",
+      "roomList": [
+        {
+          "area": 158.72,
+          "buildId": 710200940458053,
+          "buildName": "居住项目（P（2023）106号）1",
+          "floor": "22",
+          "id": 710200973152370,
+          "price": 15967.0,
+          "roomName": "2202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 2534282.24,
+          "unitName": "1"
+        },
+        {
+          "area": 144.29,
+          "buildId": 710200940482630,
+          "buildName": "居住项目（P（2023）106号）2",
+          "floor": "8",
+          "id": 710201078370417,
+          "price": 14455.0,
+          "roomName": "803",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 2085711.95,
+          "unitName": "1"
+        },
+        {
+          "area": 147.9,
+          "buildId": 710200940482630,
+          "buildName": "居住项目（P（2023）106号）2",
+          "floor": "15",
+          "id": 710201078370380,
+          "price": 14885.0,
+          "roomName": "1501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 2201491.5,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 750595721310277,
+      "name": "光谷交通招商原颂",
+      "roomList": [
+        {
+          "area": 108.43,
+          "buildId": 743090616627274,
+          "buildName": "居住项目（P（2023）090号B地块）5",
+          "floor": "25",
+          "id": 743090984050776,
+          "price": 17885.0,
+          "roomName": "2502",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 1939270.55,
+          "unitName": "1"
+        },
+        {
+          "area": 133.58,
+          "buildId": 743090616631366,
+          "buildName": "居住项目（P（2023）090号B地块）7",
+          "floor": "7",
+          "id": 743091029598286,
+          "price": 19040.46,
+          "roomName": "704",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2543424.65,
+          "unitName": "1"
+        },
+        {
+          "area": 108.96,
+          "buildId": 743090616631366,
+          "buildName": "居住项目（P（2023）090号B地块）7",
+          "floor": "11",
+          "id": 743091029602391,
+          "price": 18795.92,
+          "roomName": "1102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2048003.44,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 686176815882324,
+      "name": "大华·锦绣年华",
+      "roomList": [
+        {
+          "area": 132.93,
+          "buildId": 804663542644809,
+          "buildName": "大华·锦绣年华（二期）（K1部分及一冶地块）6",
+          "floor": "36",
+          "id": 804669353410655,
+          "price": 17310.0,
+          "roomName": "3601",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 2301018.3,
+          "unitName": "1"
+        },
+        {
+          "area": 142.47,
+          "buildId": 804663542644810,
+          "buildName": "大华·锦绣年华（二期）（K1部分及一冶地块）7",
+          "floor": "39",
+          "id": 804668580823110,
+          "price": 18280.0,
+          "roomName": "3901",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2604351.6,
+          "unitName": "1"
+        },
+        {
+          "area": 163.71,
+          "buildId": 804663542644810,
+          "buildName": "大华·锦绣年华（二期）（K1部分及一冶地块）7",
+          "floor": "12",
+          "id": 804668580823144,
+          "price": 18470.0,
+          "roomName": "1202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 3023723.7,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 722837163409480,
+      "name": "深业翠微谷",
+      "roomList": [
+        {
+          "area": 123.98,
+          "buildId": 721185611460680,
+          "buildName": "居住项目A地块15",
+          "floor": "2",
+          "id": 721185655373948,
+          "price": 15801.65,
+          "roomName": "201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "15#",
+          "totalPrice": 1959088.57,
+          "unitName": "2"
+        },
+        {
+          "area": 123.98,
+          "buildId": 721185611460680,
+          "buildName": "居住项目A地块15",
+          "floor": "3",
+          "id": 721185655378034,
+          "price": 15951.65,
+          "roomName": "302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "15#",
+          "totalPrice": 1977685.57,
+          "unitName": "2"
+        },
+        {
+          "area": 142.83,
+          "buildId": 721185611460686,
+          "buildName": "居住项目A地块8",
+          "floor": "8",
+          "id": 721185718595692,
+          "price": 15948.84,
+          "roomName": "801",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 2277972.82,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 825091332972613,
+      "name": "中建壹品·光谷元著",
+      "roomList": [
+        {
+          "area": 98.99,
+          "buildId": 864116866031878,
+          "buildName": "居住项目P(2025)229号C、D地块16",
+          "floor": "12",
+          "id": 864117218394382,
+          "price": 15192.1,
+          "roomName": "1203",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "D-16#",
+          "totalPrice": 1503865.98,
+          "unitName": "1"
+        },
+        {
+          "area": 98.99,
+          "buildId": 864116866031878,
+          "buildName": "居住项目P(2025)229号C、D地块16",
+          "floor": "15",
+          "id": 864117218394397,
+          "price": 15360.94,
+          "roomName": "1503",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "D-16#",
+          "totalPrice": 1520579.45,
+          "unitName": "1"
+        },
+        {
+          "area": 99.06,
+          "buildId": 864116866027781,
+          "buildName": "居住项目P(2025)229号C、D地块14",
+          "floor": "19",
+          "id": 864117170209038,
+          "price": 16137.52,
+          "roomName": "1903",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "D-14#",
+          "totalPrice": 1598582.73,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 3
+    },
+    {
+      "allRoomList": [],
+      "id": 826882474987589,
+      "name": "招商湖屿天澜",
+      "roomList": [
+        {
+          "area": 118.75,
+          "buildId": 845006560207115,
+          "buildName": "居住项目（武汉经开区213C6-Q12地块）变更一期6",
+          "floor": "2",
+          "id": 845007017079047,
+          "price": 17039.19,
+          "roomName": "202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 2023403.81,
+          "unitName": "1"
+        },
+        {
+          "area": 118.75,
+          "buildId": 845006560207115,
+          "buildName": "居住项目（武汉经开区213C6-Q12地块）变更一期6",
+          "floor": "3",
+          "id": 845007017079050,
+          "price": 17510.05,
+          "roomName": "302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 2079318.44,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 816851702165573,
+      "name": "保利·翡丽甲第",
+      "roomList": [
+        {
+          "area": 149.5,
+          "buildId": 846422070890757,
+          "buildName": "新建居住项目（武昌滨江核心区F1地块）1",
+          "floor": "23",
+          "id": 846422322368779,
+          "price": 43597.98,
+          "roomName": "2302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 6517898.01,
+          "unitName": "1"
+        },
+        {
+          "area": 143.95,
+          "buildId": 846422070890760,
+          "buildName": "新建居住项目（武昌滨江核心区F1地块）4",
+          "floor": "16",
+          "id": 846422422049078,
+          "price": 48335.04,
+          "roomName": "1601",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 6957829.01,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 795364598689861,
+      "name": "新希望·长粼府",
+      "roomList": [
+        {
+          "area": 96.61,
+          "buildId": 867217749516549,
+          "buildName": "武汉经开23R2项目（二期）变更4",
+          "floor": "10",
+          "id": 867217905783100,
+          "price": 13961.77,
+          "roomName": "1002",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1348846.6,
+          "unitName": "1"
+        },
+        {
+          "area": 96.44,
+          "buildId": 867217749516549,
+          "buildName": "武汉经开23R2项目（二期）变更4",
+          "floor": "8",
+          "id": 867217905787179,
+          "price": 13417.34,
+          "roomName": "802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 1293968.27,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 799170393555013,
+      "name": "文旅·月溪雅居",
+      "roomList": [
+        {
+          "area": 106.39,
+          "buildId": 792993177333829,
+          "buildName": "居住项目(电竞人才社区二期)2期(A地块)1",
+          "floor": "11",
+          "id": 792993368645705,
+          "price": 16459.0,
+          "roomName": "1104",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "A-1#",
+          "totalPrice": 1751073.01,
+          "unitName": "1"
+        },
+        {
+          "area": 106.39,
+          "buildId": 792993177333829,
+          "buildName": "居住项目(电竞人才社区二期)2期(A地块)1",
+          "floor": "13",
+          "id": 792993368649832,
+          "price": 16659.0,
+          "roomName": "1304",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "A-1#",
+          "totalPrice": 1772351.01,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 800133710762053,
+      "name": "锦宸府",
+      "roomList": [
+        {
+          "area": 124.23,
+          "buildId": 842322753044744,
+          "buildName": "经开152项目（A地块）二期7",
+          "floor": "9",
+          "id": 842322912874813,
+          "price": 16028.69,
+          "roomName": "902",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 1991244.16,
+          "unitName": "1"
+        },
+        {
+          "area": 138.5,
+          "buildId": 842322753044744,
+          "buildName": "经开152项目（A地块）二期7",
+          "floor": "13",
+          "id": 842322912874767,
+          "price": 17154.77,
+          "roomName": "1301",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 2375935.65,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 676265975529551,
+      "name": "武汉城建·承宁府",
+      "roomList": [
+        {
+          "area": 142.88,
+          "buildId": 810619060416587,
+          "buildName": "新建居住、商业设施、公园绿地项目（利北社区地块）6",
+          "floor": "7",
+          "id": 810625072521313,
+          "price": 29860.03,
+          "roomName": "702",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 4266401.09,
+          "unitName": "1"
+        },
+        {
+          "area": 166.42,
+          "buildId": 810619060416587,
+          "buildName": "新建居住、商业设施、公园绿地项目（利北社区地块）6",
+          "floor": "17",
+          "id": 810625072529480,
+          "price": 32363.69,
+          "roomName": "1702",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 5385965.29,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 721728421519462,
+      "name": "长江投开万科东合映象",
+      "roomList": [
+        {
+          "area": 166.48,
+          "buildId": 789711696138309,
+          "buildName": "东合中心P(2025)026地块住宅项目6",
+          "floor": "18",
+          "id": 789711776612429,
+          "price": 19120.0,
+          "roomName": "1801",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 3183097.6,
+          "unitName": "1"
+        },
+        {
+          "area": 148.53,
+          "buildId": 803518868701253,
+          "buildName": "东合中心P(2025)026地块住宅项目5",
+          "floor": "23",
+          "id": 803518943932504,
+          "price": 17632.0,
+          "roomName": "2302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 2618880.96,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 760858721439813,
+      "name": "招商·缦境揽阅",
+      "roomList": [
+        {
+          "area": 107.06,
+          "buildId": 832911929442570,
+          "buildName": "经开3C2地块项目（B地块）8",
+          "floor": "4",
+          "id": 832912713011472,
+          "price": 16032.07,
+          "roomName": "402",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 1716393.41,
+          "unitName": "1"
+        },
+        {
+          "area": 107.06,
+          "buildId": 832911929442570,
+          "buildName": "经开3C2地块项目（B地块）8",
+          "floor": "8",
+          "id": 832912713011484,
+          "price": 16382.07,
+          "roomName": "802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 1753864.41,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 539756198498373,
+      "name": "武汉城建汉江云宸",
+      "roomList": [
+        {
+          "area": 121.19,
+          "buildId": 531834284814415,
+          "buildName": "新建居住、公园绿地项目古田四路131号地块5",
+          "floor": "20",
+          "id": 531835128209488,
+          "price": 14008.0,
+          "roomName": "2004",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 1697629.52,
+          "unitName": "1"
+        },
+        {
+          "area": 121.19,
+          "buildId": 531834284814415,
+          "buildName": "新建居住、公园绿地项目古田四路131号地块5",
+          "floor": "32",
+          "id": 531835128205393,
+          "price": 13908.0,
+          "roomName": "3201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 1685510.52,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 580371140517957,
+      "name": "湖畔大观",
+      "roomList": [
+        {
+          "area": 113.33,
+          "buildId": 571842224316486,
+          "buildName": "居住项目（湖畔捌号）2",
+          "floor": "8",
+          "id": 571843719430244,
+          "price": 14582.0,
+          "roomName": "806",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1652578.06,
+          "unitName": "1"
+        },
+        {
+          "area": 95.78,
+          "buildId": 571842224316490,
+          "buildName": "居住项目（湖畔捌号）6",
+          "floor": "25",
+          "id": 571844047143018,
+          "price": 15353.17,
+          "roomName": "2505",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 1470526.62,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 447936956903500,
+      "name": "维佳·关山郡",
+      "roomList": [
+        {
+          "area": 111.28,
+          "buildId": 705587151552582,
+          "buildName": "居住、商务、商业项目（维佳·关山郡）A地块5号楼住宅",
+          "floor": "13",
+          "id": 705587583103049,
+          "price": 24309.09,
+          "roomName": "1302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 2705115.54,
+          "unitName": "2"
+        },
+        {
+          "area": 121.77,
+          "buildId": 705587151552582,
+          "buildName": "居住、商务、商业项目（维佳·关山郡）A地块5号楼住宅",
+          "floor": "15",
+          "id": 705587583103058,
+          "price": 24609.09,
+          "roomName": "1504",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 2996648.89,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 477723038842956,
+      "name": "武汉城建天樾",
+      "roomList": [
+        {
+          "area": 139.09,
+          "buildId": 462828998709325,
+          "buildName": "新建居住、商业、公园绿地项目（崇仁路023号地块项目）6",
+          "floor": "36",
+          "id": 462830661386339,
+          "price": 31392.79,
+          "roomName": "3604",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 4366423.16,
+          "unitName": "/"
+        },
+        {
+          "area": 171.58,
+          "buildId": 668098308857929,
+          "buildName": "新建居住、商业、公园绿地项目（C地块）8",
+          "floor": "21",
+          "id": 668098349092981,
+          "price": 32552.87,
+          "roomName": "2101",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 5585421.43,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 510948422303829,
+      "name": "越秀天悦文华",
+      "roomList": [
+        {
+          "area": 107.43,
+          "buildId": 523331995873349,
+          "buildName": "新建居住项目 (汉江湾P(2023)014号项目)1",
+          "floor": "41",
+          "id": 523340198686846,
+          "price": 17991.0,
+          "roomName": "4103",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 1932773.13,
+          "unitName": "1"
+        },
+        {
+          "area": 142.34,
+          "buildId": 523331995873350,
+          "buildName": "新建居住项目 (汉江湾P(2023)014号项目)2、P4",
+          "floor": "31",
+          "id": 523340268806216,
+          "price": 21041.0,
+          "roomName": "3103",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2",
+          "totalPrice": 2994975.94,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 334503202562127,
+      "name": "联投悦西湖",
+      "roomList": [
+        {
+          "area": 141.81,
+          "buildId": 419287330140230,
+          "buildName": "居住项目（花山12号地）10B",
+          "floor": "5",
+          "id": 419287886897234,
+          "price": 11046.58,
+          "roomName": "501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "10B#",
+          "totalPrice": 1566515.51,
+          "unitName": "/"
+        },
+        {
+          "area": 100.32,
+          "buildId": 419287330140231,
+          "buildName": "居住项目（花山12号地）3",
+          "floor": "2",
+          "id": 419287966744655,
+          "price": 11244.19,
+          "roomName": "203",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 1128017.14,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 329239308890210,
+      "name": "南山锦宸",
+      "roomList": [
+        {
+          "area": 88.65,
+          "buildId": 312479110279237,
+          "buildName": "居住、商业、社会福利项目（南山樾府）1",
+          "floor": "18",
+          "id": 313169780539475,
+          "price": 26867.0,
+          "roomName": "1804",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 2381759.55,
+          "unitName": "1"
+        },
+        {
+          "area": 88.65,
+          "buildId": 312479110279237,
+          "buildName": "居住、商业、社会福利项目（南山樾府）1",
+          "floor": "24",
+          "id": 313169780551753,
+          "price": 28103.0,
+          "roomName": "2404",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 2491330.95,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 329239308886085,
+      "name": "中交澄园",
+      "roomList": [
+        {
+          "area": 133.53,
+          "buildId": 353433144909893,
+          "buildName": "青山008号地块项目10",
+          "floor": "8",
+          "id": 353650605035618,
+          "price": 28027.0,
+          "roomName": "802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "10#",
+          "totalPrice": 3742445.31,
+          "unitName": "1"
+        },
+        {
+          "area": 126.48,
+          "buildId": 353433144909897,
+          "buildName": "青山008号地块项目4",
+          "floor": "6",
+          "id": 353650367529062,
+          "price": 24589.0,
+          "roomName": "604",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "4#",
+          "totalPrice": 3110016.72,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415100490,
+      "name": "招商·武汉城建未来中心",
+      "roomList": [
+        {
+          "area": 164.81,
+          "buildId": 326347322646612,
+          "buildName": "经开077项目（B2地块）8",
+          "floor": "5",
+          "id": 336903218966629,
+          "price": 22981.0,
+          "roomName": "501",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "B2-8#",
+          "totalPrice": 3787498.61,
+          "unitName": "2"
+        },
+        {
+          "area": 165.85,
+          "buildId": 326347322646600,
+          "buildName": "经开077项目（B2地块）12",
+          "floor": "4",
+          "id": 336893569630291,
+          "price": 20394.0,
+          "roomName": "401",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "B2-12#",
+          "totalPrice": 3382344.9,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 334502236389464,
+      "name": "孔雀城航天府",
+      "roomList": [
+        {
+          "area": 91.97,
+          "buildId": 312484029026379,
+          "buildName": "居住项目（孔雀城航天府·滨江苑二期项目）15",
+          "floor": "11",
+          "id": 313316476158071,
+          "price": 6466.77,
+          "roomName": "1103",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "15#",
+          "totalPrice": 594748.84,
+          "unitName": "一"
+        },
+        {
+          "area": 130.95,
+          "buildId": 312484029026387,
+          "buildName": "居住项目（孔雀城航天府·滨江苑二期项目）3",
+          "floor": "1",
+          "id": 313316516470855,
+          "price": 6802.0,
+          "roomName": "102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 890721.9,
+          "unitName": "一"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 334502236389467,
+      "name": "绿都中央公园二期",
+      "roomList": [
+        {
+          "area": 95.99,
+          "buildId": 748408250290247,
+          "buildName": "富力绿都中央公园6",
+          "floor": "18",
+          "id": 748409402990694,
+          "price": 11314.76,
+          "roomName": "1803",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 1086103.81,
+          "unitName": "1"
+        },
+        {
+          "area": 128.42,
+          "buildId": 748408250290247,
+          "buildName": "富力绿都中央公园6",
+          "floor": "26",
+          "id": 748409402994772,
+          "price": 11564.76,
+          "roomName": "2604",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 1485146.48,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 2
+    },
+    {
+      "allRoomList": [],
+      "id": 334502236393544,
+      "name": "城投联投江南岸",
+      "roomList": [
+        {
+          "area": 111.41,
+          "buildId": 790283908853831,
+          "buildName": "新建居住、商业、小学、防护绿地和公园绿地项目三期(C)地块(变更)3",
+          "floor": "27",
+          "id": 790284879765619,
+          "price": 13808.0,
+          "roomName": "2702",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 1538349.28,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334503154655302,
+      "name": "武汉城建·中央云城",
+      "roomList": [
+        {
+          "area": 132.6,
+          "buildId": 846422131306757,
+          "buildName": "新建居住、商业服务业设施项目（变更）1",
+          "floor": "12",
+          "id": 846422472421681,
+          "price": 27955.0,
+          "roomName": "1201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3706833.0,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415100492,
+      "name": "首创天阅一江源",
+      "roomList": [
+        {
+          "area": 121.9,
+          "buildId": 312483702353989,
+          "buildName": "新建居住、文化设施、文物古迹、小学、绿地项目（宗关铁桥片B、C、E地块）B1号楼、S6号楼商业、S7号楼商业",
+          "floor": "40",
+          "id": 313311482028136,
+          "price": 27960.0,
+          "roomName": "4003",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "B1#",
+          "totalPrice": 3408324.0,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415100502,
+      "name": "中铁阅湖郡",
+      "roomList": [
+        {
+          "area": 108.44,
+          "buildId": 435221861371975,
+          "buildName": "“中铁阅湖郡”一期12",
+          "floor": "19",
+          "id": 435222381523050,
+          "price": 19418.0,
+          "roomName": "1902",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "12#",
+          "totalPrice": 2105687.92,
+          "unitName": "一"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415100506,
+      "name": "金融街金悦府",
+      "roomList": [
+        {
+          "area": 101.43,
+          "buildId": 312481026375750,
+          "buildName": "当代·君悦湾三期（住宅、商业及地下室等）11",
+          "floor": "32",
+          "id": 313209347047530,
+          "price": 17866.0,
+          "roomName": "3202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "11#",
+          "totalPrice": 1812148.38,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415104585,
+      "name": "新城天悦观澜",
+      "roomList": [
+        {
+          "area": 93.19,
+          "buildId": 312481935634504,
+          "buildName": "天悦观澜13",
+          "floor": "30-31",
+          "id": 313290723184767,
+          "price": 7561.0,
+          "roomName": "30-3103",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 704609.59,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415104589,
+      "name": "美院幸福里",
+      "roomList": [
+        {
+          "area": 77.13,
+          "buildId": 312481134604362,
+          "buildName": "瑞和华府B地块（住宅、商业、配电房及地下等）8",
+          "floor": "18",
+          "id": 313215007961199,
+          "price": 12088.0,
+          "roomName": "1802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 932347.44,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334502236389448,
+      "name": "美联城观",
+      "roomList": [
+        {
+          "area": 115.34,
+          "buildId": 312484447273030,
+          "buildName": "新建居住项目（石桥村城中村改造K4地块）10",
+          "floor": "32",
+          "id": 313321920393312,
+          "price": 21550.0,
+          "roomName": "3201",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "K4-10#",
+          "totalPrice": 2485577.0,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 329239308886091,
+      "name": "福星惠誉星誉国际",
+      "roomList": [
+        {
+          "area": 140.76,
+          "buildId": 312482657247301,
+          "buildName": "新建居住项目（红桥村城中村改造K7地块）1号住宅及地下室",
+          "floor": "33",
+          "id": 313298309832830,
+          "price": 26257.9,
+          "roomName": "3301",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3696062.0,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 329239308886097,
+      "name": "保利时光印象",
+      "roomList": [
+        {
+          "area": 93.2,
+          "buildId": 312482660368468,
+          "buildName": "P(2019)162地块21",
+          "floor": "18",
+          "id": 313298499817551,
+          "price": 14081.0,
+          "roomName": "1804",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "P201916221#",
+          "totalPrice": 1312349.2,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501106548825,
+      "name": "尚城国际",
+      "roomList": [
+        {
+          "area": 126.31,
+          "buildId": 312481699909710,
+          "buildName": "新建居住、商业项目（一期）9号住宅",
+          "floor": "39",
+          "id": 313287898509409,
+          "price": 13603.0,
+          "roomName": "3904",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "9#",
+          "totalPrice": 1718194.93,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501415100489,
+      "name": "长江广电·光谷家",
+      "roomList": [
+        {
+          "area": 178.77,
+          "buildId": 523331917291591,
+          "buildName": "湖北广电基地生活配套项目17B",
+          "floor": "28",
+          "id": 523338303062087,
+          "price": 18936.0,
+          "roomName": "2802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "17B#",
+          "totalPrice": 3385188.72,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334501106552915,
+      "name": "武汉城建天汇龙城",
+      "roomList": [
+        {
+          "area": 142.59,
+          "buildId": 312481235038283,
+          "buildName": "天汇龙城（龙桂苑A区）项目6",
+          "floor": "30",
+          "id": 313227877671024,
+          "price": 10587.0,
+          "roomName": "3004",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 1509600.33,
+          "unitName": "一"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334503273410660,
+      "name": "中法企业中心",
+      "roomList": [
+        {
+          "area": 95.9,
+          "buildId": 312481210605641,
+          "buildName": "商服、住宅项目（中法企业中心）5",
+          "floor": "4",
+          "id": 313215441150075,
+          "price": 12634.0,
+          "roomName": "402",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 1211600.6,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334503397294191,
+      "name": "西北湖壹号御玺湾",
+      "roomList": [
+        {
+          "area": 317.79,
+          "buildId": 312574680260678,
+          "buildName": "顶琇西北湖C地块2",
+          "floor": "17",
+          "id": 313374897758298,
+          "price": 35583.0,
+          "roomName": "1701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "C-2#",
+          "totalPrice": 11307921.57,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 334503397294201,
+      "name": "星都汇",
+      "roomList": [
+        {
+          "area": 121.74,
+          "buildId": 594835100061769,
+          "buildName": "宜化·星都汇三期（D区）项目D2住宅",
+          "floor": "7",
+          "id": 594835687067751,
+          "price": 12820.0,
+          "roomName": "701",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "D2",
+          "totalPrice": 1560706.8,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 347273668268115,
+      "name": "恺德信达樾景臺",
+      "roomList": [
+        {
+          "area": 132.41,
+          "buildId": 398053932576837,
+          "buildName": "居住、商务、防护绿地项目1",
+          "floor": "23",
+          "id": 398055857107052,
+          "price": 22746.57,
+          "roomName": "2301",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 3011873.33,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 347273668268129,
+      "name": "车都外校城",
+      "roomList": [
+        {
+          "area": 157.22,
+          "buildId": 750182770610248,
+          "buildName": "车都·外校城(A-1地块)A10",
+          "floor": "5-6",
+          "id": 750183122911324,
+          "price": 14038.0,
+          "roomName": "5-602",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "A10#",
+          "totalPrice": 2207054.36,
+          "unitName": "3"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 347273668268133,
+      "name": "信达新外滩",
+      "roomList": [
+        {
+          "area": 116.49,
+          "buildId": 348640400150600,
+          "buildName": "新建居住项目（武昌区清真寺危房改造二期A片（一期）项目）6",
+          "floor": "32",
+          "id": 348994359832656,
+          "price": 37076.0,
+          "roomName": "3207",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 4318983.24,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 356580278653011,
+      "name": "美联奥公馆",
+      "roomList": [
+        {
+          "area": 116.34,
+          "buildId": 355804874821705,
+          "buildName": "居住项目（美联·奥公馆）2",
+          "floor": "4",
+          "id": 355839487615073,
+          "price": 15891.0,
+          "roomName": "403",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1848758.94,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 445105776463944,
+      "name": "长江新天地",
+      "roomList": [
+        {
+          "area": 167.74,
+          "buildId": 511659152461893,
+          "buildName": "新建居住、公园绿地项目（B4-2地块）6",
+          "floor": "14",
+          "id": 511659229298795,
+          "price": 39375.0,
+          "roomName": "1402",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "B4-6",
+          "totalPrice": 6604762.5,
+          "unitName": "/"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 515850699612242,
+      "name": "能建青誉府",
+      "roomList": [
+        {
+          "area": 98.85,
+          "buildId": 527958721568843,
+          "buildName": "青山52、53街坊一期7",
+          "floor": "23",
+          "id": 527959316705387,
+          "price": 19884.52,
+          "roomName": "2302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "7#",
+          "totalPrice": 1965584.8,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 481987158683717,
+      "name": "保利·锦上印 | 珀萃",
+      "roomList": [
+        {
+          "area": 106.93,
+          "buildId": 792278571020361,
+          "buildName": "新建居住、轨道交通、防护绿地项目（二期）8",
+          "floor": "16",
+          "id": 792280812953692,
+          "price": 12777.0,
+          "roomName": "1602",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 1366244.61,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 670617866563653,
+      "name": "湖北科投｜万科·光谷锦上",
+      "roomList": [
+        {
+          "area": 134.87,
+          "buildId": 719183582220358,
+          "buildName": "居住、公园绿地项目(P(2024)196号)6",
+          "floor": "5",
+          "id": 719183807848567,
+          "price": 18343.33,
+          "roomName": "502",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 2473964.92,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 763357430161535,
+      "name": "天创云和奕",
+      "roomList": [
+        {
+          "area": 135.54,
+          "buildId": 782721385078857,
+          "buildName": "新建居住、通信设施项目（高森地块一期）5",
+          "floor": "11",
+          "id": 782721489920113,
+          "price": 17343.18,
+          "roomName": "1102",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 2350694.62,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 781406555324501,
+      "name": "保利·星奕",
+      "roomList": [
+        {
+          "area": 128.94,
+          "buildId": 820501215252551,
+          "buildName": "新建居住、防护绿地项目（光霞村K6地块）（变更）8",
+          "floor": "8",
+          "id": 820501437079645,
+          "price": 17333.33,
+          "roomName": "802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "8#",
+          "totalPrice": 2234959.57,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 781406555324511,
+      "name": "汉阳城更·一方砚",
+      "roomList": [
+        {
+          "area": 95.59,
+          "buildId": 752308548304971,
+          "buildName": "新建居住项目（复印机厂一期地块）6",
+          "floor": "13",
+          "id": 752309036318800,
+          "price": 15292.93,
+          "roomName": "1302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "6#",
+          "totalPrice": 1461851.18,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 750719794376773,
+      "name": "璞拾光屿",
+      "roomList": [
+        {
+          "area": 141.86,
+          "buildId": 813092167462981,
+          "buildName": "居住项目（P（2024）166号C地块、D地块）项目13",
+          "floor": "8",
+          "id": 813092332621917,
+          "price": 20954.55,
+          "roomName": "802",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "13#",
+          "totalPrice": 2972612.46,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 756992061558853,
+      "name": "邦泰·璟和",
+      "roomList": [
+        {
+          "area": 170.41,
+          "buildId": 752308546019405,
+          "buildName": "华美饲料地块及青山滨江西片F地块（邦泰·璟和）5",
+          "floor": "22",
+          "id": 752308939407431,
+          "price": 24062.56,
+          "roomName": "2202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "5#",
+          "totalPrice": 4100500.85,
+          "unitName": "一"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 721728421519466,
+      "name": "幸福湾·星樾",
+      "roomList": [
+        {
+          "area": 96.43,
+          "buildId": 621703264202821,
+          "buildName": "A地块居住、中小学、公园绿地项目1",
+          "floor": "7",
+          "id": 621703484080227,
+          "price": 14538.0,
+          "roomName": "703",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 1401899.34,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 689726184955981,
+      "name": "汉阳·澍",
+      "roomList": [
+        {
+          "area": 88.88,
+          "buildId": 734952798949445,
+          "buildName": "新建居住项目（鲤鱼洲三村C3-1地块一期）10",
+          "floor": "20",
+          "id": 734952937504844,
+          "price": 15173.0,
+          "roomName": "2001",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "10#",
+          "totalPrice": 1348576.24,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 704747788468293,
+      "name": "华发外滩玺",
+      "roomList": [
+        {
+          "area": 243.79,
+          "buildId": 720477237620805,
+          "buildName": "新建居住、商业、商务、防护绿地项目（二期）1",
+          "floor": "23",
+          "id": 720477268013172,
+          "price": 52723.0,
+          "roomName": "2302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 12853340.17,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 708885269098573,
+      "name": "长江天元",
+      "roomList": [
+        {
+          "area": 238.44,
+          "buildId": 703124686045254,
+          "buildName": "新建居住、商业服务业设施、防护绿地项目（二期）1",
+          "floor": "25",
+          "id": 703124711333986,
+          "price": 54753.99,
+          "roomName": "2502",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 13055541.38,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 721728421519439,
+      "name": "建发·璟玥",
+      "roomList": [
+        {
+          "area": 119.38,
+          "buildId": 770335420895301,
+          "buildName": "新建居住、中小学项目（傅家坡客运站B地块二期）2",
+          "floor": "2",
+          "id": 770335525163103,
+          "price": 31577.12,
+          "roomName": "202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 3769676.59,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 806156386697319,
+      "name": "洪投蓝城·桂悦宏章",
+      "roomList": [
+        {
+          "area": 113.29,
+          "buildId": 816699369234502,
+          "buildName": "洪山区板桥小区A地块开发项目（变更）11",
+          "floor": "5",
+          "id": 816704977838164,
+          "price": 14000.0,
+          "roomName": "502",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "11#",
+          "totalPrice": 1586060.0,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 807946197209157,
+      "name": "KIC创新天地·漫序",
+      "roomList": [
+        {
+          "area": 128.06,
+          "buildId": 807514143813703,
+          "buildName": "居住、商务、商业项目（光谷创新天地）R23",
+          "floor": "11",
+          "id": 807518324564084,
+          "price": 16262.0,
+          "roomName": "1101",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3",
+          "totalPrice": 2082511.72,
+          "unitName": "2"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 789914227425364,
+      "name": "联投清能·曼雲天樾",
+      "roomList": [
+        {
+          "area": 133.02,
+          "buildId": 789448506826821,
+          "buildName": "居住项目（P（2025）051号）1",
+          "floor": "20",
+          "id": 789449109139577,
+          "price": 21210.0,
+          "roomName": "2001",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 2821354.2,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 793086526021748,
+      "name": "联发光合新澍",
+      "roomList": [
+        {
+          "area": 116.48,
+          "buildId": 805370973319237,
+          "buildName": "居住、防护绿地项目（P（2025）180）号2",
+          "floor": "2",
+          "id": 805374973198432,
+          "price": 17054.22,
+          "roomName": "202",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "2#",
+          "totalPrice": 1986475.55,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 794831816589381,
+      "name": "招商长江序",
+      "roomList": [
+        {
+          "area": 166.09,
+          "buildId": 845297422639365,
+          "buildName": "新建居住、公园绿地项目（2026-011）3",
+          "floor": "34",
+          "id": 845298118824236,
+          "price": 42093.0,
+          "roomName": "3401",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "3#",
+          "totalPrice": 6991226.37,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    },
+    {
+      "allRoomList": [],
+      "id": 852150170538053,
+      "name": "武汉城建·春风里",
+      "roomList": [
+        {
+          "area": 125.33,
+          "buildId": 848899818418437,
+          "buildName": "居住项目（群富里223号地块项目）南地块一期1",
+          "floor": "3",
+          "id": 848900228272394,
+          "price": 10089.0,
+          "roomName": "302",
+          "roomTypeName": "",
+          "saleStatus": 1,
+          "shortBuildName": "1#",
+          "totalPrice": 1264454.37,
+          "unitName": "1"
+        }
+      ],
+      "soldNum": 1
+    }
+  ],
+  "time": "2026-12-13 00:00:00",
+  "totalPages": 2,
+  "totalSoldNum": 75
+}
