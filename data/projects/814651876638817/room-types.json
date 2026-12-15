@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 23:03:28",
+  "generatedAt": "2026-12-16 02:47:56",
   "projectId": 814651876638817,
   "status": "complete",
   "types": [
@@ -177,7 +177,7 @@
     },
     {
       "area": 114.0,
-      "availableRoomNum": 42,
+      "availableRoomNum": 40,
       "buildList": [
         {
           "abnormalRoomNum": 0,
@@ -198,7 +198,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 17,
+          "availableRoomNum": 16,
           "buildId": 820234721685575,
           "buildName": "新建居住项目（陶家岭公交停保场地块）8",
           "buildShortName": "8#",
@@ -209,13 +209,13 @@
           "floorTotal": 32,
           "oldUnitName": "1",
           "roomTotal": 64,
-          "soldNum": 47,
+          "soldNum": 48,
           "unitId": 0,
           "unitName": "1"
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 4,
+          "availableRoomNum": 3,
           "buildId": 820234721685576,
           "buildName": "新建居住项目（陶家岭公交停保场地块）9",
           "buildShortName": "9#",
@@ -226,7 +226,7 @@
           "floorTotal": 25,
           "oldUnitName": "1",
           "roomTotal": 50,
-          "soldNum": 46,
+          "soldNum": 47,
           "unitId": 0,
           "unitName": "1"
         }
@@ -240,7 +240,7 @@
     },
     {
       "area": 101.0,
-      "availableRoomNum": 34,
+      "availableRoomNum": 33,
       "buildList": [
         {
           "abnormalRoomNum": 0,
@@ -278,7 +278,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 5,
+          "availableRoomNum": 4,
           "buildId": 820234721685576,
           "buildName": "新建居住项目（陶家岭公交停保场地块）9",
           "buildShortName": "9#",
@@ -289,7 +289,7 @@
           "floorTotal": 25,
           "oldUnitName": "1",
           "roomTotal": 50,
-          "soldNum": 45,
+          "soldNum": 46,
           "unitId": 0,
           "unitName": "1"
         }
