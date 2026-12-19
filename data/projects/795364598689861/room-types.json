@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 14:02:49",
+  "generatedAt": "2026-12-19 12:18:34",
   "projectId": 795364598689861,
   "status": "complete",
   "types": [
@@ -72,23 +72,6 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 1,
-          "buildId": 312481879474256,
-          "buildName": "武汉经开23R2项目（二期）变更2",
-          "buildShortName": "2#",
-          "buildType": "高层",
-          "buildTypeId": 4,
-          "evidenceId": 820149801222213,
-          "evidenceName": "武房开预售[2026]177号",
-          "floorTotal": 32,
-          "oldUnitName": "2",
-          "roomTotal": 31,
-          "soldNum": 30,
-          "unitId": 0,
-          "unitName": "2"
-        },
-        {
-          "abnormalRoomNum": 0,
           "availableRoomNum": 0,
           "buildId": 312481879474256,
           "buildName": "武汉经开23R2项目（二期）变更2",
@@ -103,6 +86,23 @@
           "soldNum": 31,
           "unitId": 0,
           "unitName": "1"
+        },
+        {
+          "abnormalRoomNum": 0,
+          "availableRoomNum": 1,
+          "buildId": 312481879474256,
+          "buildName": "武汉经开23R2项目（二期）变更2",
+          "buildShortName": "2#",
+          "buildType": "高层",
+          "buildTypeId": 4,
+          "evidenceId": 820149801222213,
+          "evidenceName": "武房开预售[2026]177号",
+          "floorTotal": 32,
+          "oldUnitName": "2",
+          "roomTotal": 31,
+          "soldNum": 30,
+          "unitId": 0,
+          "unitName": "2"
         }
       ],
       "effectImage": null,
@@ -114,7 +114,7 @@
     },
     {
       "area": 97.0,
-      "availableRoomNum": 19,
+      "availableRoomNum": 18,
       "buildList": [
         {
           "abnormalRoomNum": 0,
@@ -135,7 +135,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 11,
+          "availableRoomNum": 10,
           "buildId": 312481879474255,
           "buildName": "武汉经开23R2项目（二期）变更1",
           "buildShortName": "1#",
@@ -146,7 +146,7 @@
           "floorTotal": 32,
           "oldUnitName": "2",
           "roomTotal": 31,
-          "soldNum": 20,
+          "soldNum": 21,
           "unitId": 0,
           "unitName": "2"
         },

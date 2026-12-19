@@ -1,9 +1,153 @@
 {
-  "count": 387,
-  "enrichmentUpdatedAt": "2026-12-18 14:03:11",
-  "generatedAt": "2026-12-18 14:03:14",
-  "listUpdatedAt": "2026-12-18 14:03:14",
+  "count": 382,
+  "enrichmentUpdatedAt": "2026-12-19 12:18:53",
+  "generatedAt": "2026-12-19 12:18:54",
+  "listUpdatedAt": "2026-12-19 12:18:54",
   "projects": [
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/444bb319f81841058fcfdff9e11bf38b.png",
+      "id": 334501415100492,
+      "name": "首创天阅一江源",
+      "salePrice": 25000.0,
+      "soldChartImg": "https://img.wufangtong.cn/d62fa6105a71406f95e876ce8ac08c0a.png",
+      "soldNum": 17
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/1da007a5e6224f01b4ba19e55870ae8a.png",
+      "id": 334503250387027,
+      "name": "都市径水澜苑",
+      "salePrice": 6000.0,
+      "soldChartImg": "https://img.wufangtong.cn/96c5ad791f3846c1a9d536f41ad59f06.png",
+      "soldNum": 4
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/6968a2e598f84629845eb7351a93e0e9.png",
+      "id": 329239308886097,
+      "name": "保利时光印象",
+      "salePrice": 7800.0,
+      "soldChartImg": "https://img.wufangtong.cn/1c2b02c2993a4039b7b29eb72dfc5fcd.png",
+      "soldNum": 9
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/e65445abc4ab4bf69591fb2693e9edb1.png",
+      "id": 795364598689861,
+      "name": "新希望·长粼府",
+      "salePrice": 13000.0,
+      "soldChartImg": "https://img.wufangtong.cn/cabf2bc06b304cff9be7b4159746e58a.png",
+      "soldNum": 37
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/5c4755557bf94ef7bb25c7574bf6a2e5.png",
+      "id": 334502236393549,
+      "name": "云玺1932",
+      "salePrice": 19000.0,
+      "soldChartImg": "https://img.wufangtong.cn/a7b6a35323c34aeca6ddeb47ea0118ef.png",
+      "soldNum": 2
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/e317e3efd07341a9a44b6df87c1482b4.png",
+      "id": 334503202562143,
+      "name": "交投华园",
+      "salePrice": 13000.0,
+      "soldChartImg": "https://img.wufangtong.cn/8b1446cfe0e141cd90ae43bc755ddb3e.png",
+      "soldNum": 2
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/27bc793a49024b6a9c33b4789601fbb0.png",
+      "id": 334520358039662,
+      "name": "中国铁建知语城",
+      "salePrice": 9426.0,
+      "soldChartImg": "https://img.wufangtong.cn/6d6a6ab53f0d47a286246c1cac624641.png",
+      "soldNum": 0
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/9fb2c790cfc046979fa659d4821cce36.png",
+      "id": 573644263977036,
+      "name": "天创云和樾",
+      "salePrice": 19000.0,
+      "soldChartImg": "https://img.wufangtong.cn/89a9ea2513e943c1b60f3adbd42f7628.png",
+      "soldNum": 2
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/542bc0940e2743c7b7d2ce31a81a8a8b.png",
+      "id": 334501106548818,
+      "name": "华发公园首府",
+      "salePrice": 32000.0,
+      "soldChartImg": "https://img.wufangtong.cn/197598159fb0496192c04ad35813b349.png",
+      "soldNum": 48
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/1606f16e3ce44e22b3f4848a356058a7.png",
+      "id": 334501415100506,
+      "name": "金融街金悦府",
+      "salePrice": 12000.0,
+      "soldChartImg": "https://img.wufangtong.cn/9fe9a5cb54d748b895aa3365ad6b0d2c.png",
+      "soldNum": 22
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/5d16c4e59438497688162eb1a0a0ac44.png",
+      "id": 329239308890197,
+      "name": "中国铁建知语1901",
+      "salePrice": 4480.0,
+      "soldChartImg": "https://img.wufangtong.cn/80227c2745ed4a54b724ecaf022591a5.png",
+      "soldNum": 56
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/9216d9739d97416d866d0f44805820eb.png",
+      "id": 334503154655334,
+      "name": "东原朗阅",
+      "salePrice": 8220.0,
+      "soldChartImg": "https://img.wufangtong.cn/cbbec193606f476d91f4ba469a896589.png",
+      "soldNum": 0
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/d99a7d239b3c4d79898ecf9be22fc99e.png",
+      "id": 334503202558026,
+      "name": "融创光谷壹号院",
+      "salePrice": 18500.0,
+      "soldChartImg": "https://img.wufangtong.cn/6fdf4ffe481c4241995496c51b90b944.png",
+      "soldNum": 23
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/75be2c80a04f41bfb9f5bfcefda74a84.png",
+      "id": 334502133780588,
+      "name": "弘阳印月府",
+      "salePrice": 18300.0,
+      "soldChartImg": "https://img.wufangtong.cn/488cf82e68a44883b09006a0c22d2df8.png",
+      "soldNum": 0
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/414f16928bb340f5a3971f525c744349.png",
+      "id": 334503154651206,
+      "name": "山海观",
+      "salePrice": 7000.0,
+      "soldChartImg": "https://img.wufangtong.cn/42bcad56ca504a99be59f5331de625c0.png",
+      "soldNum": 17
+    },
+    {
+      "date": "2026-12-19",
+      "douYinSoldChartImg": "https://img.wufangtong.cn/f7abfd7cc5644435b21dc21f19c61326.png",
+      "id": 334503154651205,
+      "name": "中南云城",
+      "salePrice": 12500.0,
+      "soldChartImg": "https://img.wufangtong.cn/a04a68921baa4b6ab0d3b09ebf621354.png",
+      "soldNum": 0
+    },
     {
       "date": "2026-12-18",
       "douYinSoldChartImg": "https://img.wufangtong.cn/ce1ee5f99c7c456bae5a1adf12bbde05.png",
@@ -11,7 +155,7 @@
       "name": "中建壹品·光谷元著",
       "salePrice": 14500.0,
       "soldChartImg": "https://img.wufangtong.cn/86a7ba5d52474130bc43867662de6ffd.png",
-      "soldNum": 93
+      "soldNum": 81
     },
     {
       "date": "2026-12-18",
@@ -29,7 +173,7 @@
       "name": "武汉城建·春风里",
       "salePrice": 9000.0,
       "soldChartImg": "https://img.wufangtong.cn/e875bf5173324c3e96d01845d7493c84.png",
-      "soldNum": 15
+      "soldNum": 14
     },
     {
       "date": "2026-12-18",
@@ -38,7 +182,7 @@
       "name": "星科·缦庭",
       "salePrice": 15000.0,
       "soldChartImg": "https://img.wufangtong.cn/8707567778ed44e08325b6cf6ee86319.png",
-      "soldNum": 78
+      "soldNum": 75
     },
     {
       "date": "2026-12-18",
@@ -47,7 +191,7 @@
       "name": "保利·翡丽甲第",
       "salePrice": 45000.0,
       "soldChartImg": "https://img.wufangtong.cn/1613f5dced984a088af1055bfaa13cd7.png",
-      "soldNum": -3
+      "soldNum": -4
     },
     {
       "date": "2026-12-18",
@@ -65,7 +209,7 @@
       "name": "青山国投绿城·锦棠翠晓",
       "salePrice": 13518.0,
       "soldChartImg": "https://img.wufangtong.cn/2fc6bf2b2a484999be3da4b72a133d81.png",
-      "soldNum": 16
+      "soldNum": 15
     },
     {
       "date": "2026-12-18",
@@ -74,7 +218,7 @@
       "name": "洪投蓝城·桂悦宏章",
       "salePrice": 16000.0,
       "soldChartImg": "https://img.wufangtong.cn/c740f90078a74b36afed3b77502bcf6d.png",
-      "soldNum": 25
+      "soldNum": 22
     },
     {
       "date": "2026-12-18",
@@ -83,7 +227,7 @@
       "name": "伟星·星宸玖序",
       "salePrice": 18000.0,
       "soldChartImg": "https://img.wufangtong.cn/6361ed908cf54e12a352c4fb7a876a5e.png",
-      "soldNum": 78
+      "soldNum": 76
     },
     {
       "date": "2026-12-18",
@@ -92,7 +236,7 @@
       "name": "保利·星奕",
       "salePrice": 15500.0,
       "soldChartImg": "https://img.wufangtong.cn/333dea515d4448128b1a95c157568a42.png",
-      "soldNum": 22
+      "soldNum": 16
     },
     {
       "date": "2026-12-18",
@@ -101,7 +245,7 @@
       "name": "邦泰悦九章",
       "salePrice": 15100.0,
       "soldChartImg": "https://img.wufangtong.cn/90e2c11ac30f46368916701aec0b4bd9.png",
-      "soldNum": 112
+      "soldNum": 108
     },
     {
       "date": "2026-12-18",
@@ -146,7 +290,7 @@
       "name": "光谷地产·金地丨铂翠",
       "salePrice": 13129.0,
       "soldChartImg": "https://img.wufangtong.cn/a58a15b750924701832254b4a15aee81.png",
-      "soldNum": 57
+      "soldNum": 55
     },
     {
       "date": "2026-12-18",
@@ -164,7 +308,7 @@
       "name": "绿城光谷桂府",
       "salePrice": 11000.0,
       "soldChartImg": "https://img.wufangtong.cn/d7693dfd44ff4af09a70cb2a8710bd1a.png",
-      "soldNum": 46
+      "soldNum": 43
     },
     {
       "date": "2026-12-18",
@@ -173,7 +317,7 @@
       "name": "华中科学生态城·嘉园里",
       "salePrice": 14900.0,
       "soldChartImg": "https://img.wufangtong.cn/0a770ee312504aa384064e424acc7069.png",
-      "soldNum": 16
+      "soldNum": 15
     },
     {
       "date": "2026-12-18",
@@ -209,7 +353,7 @@
       "name": "汉阳·澍",
       "salePrice": 13000.0,
       "soldChartImg": "https://img.wufangtong.cn/3c8f95a5c6d2453f8d6bcdaf090321ae.png",
-      "soldNum": 33
+      "soldNum": 32
     },
     {
       "date": "2026-12-18",
@@ -218,7 +362,7 @@
       "name": "武汉麓洲",
       "salePrice": 25991.0,
       "soldChartImg": "https://img.wufangtong.cn/97d8d85ac5e84d2a9115c1e22adeb01b.png",
-      "soldNum": 11
+      "soldNum": 12
     },
     {
       "date": "2026-12-18",
@@ -254,7 +398,7 @@
       "name": "维佳·关山郡",
       "salePrice": 15500.0,
       "soldChartImg": "https://img.wufangtong.cn/d6099e1b59434abeba992bb2cfb0c286.png",
-      "soldNum": 32
+      "soldNum": 31
     },
     {
       "date": "2026-12-18",
@@ -263,7 +407,7 @@
       "name": "华侨城红坊",
       "salePrice": 15000.0,
       "soldChartImg": "https://img.wufangtong.cn/5491bf21d7884261bff6f0778954b181.png",
-      "soldNum": 34
+      "soldNum": 33
     },
     {
       "date": "2026-12-18",
@@ -272,7 +416,7 @@
       "name": "华侨城·天荟",
       "salePrice": 11500.0,
       "soldChartImg": "https://img.wufangtong.cn/b89ef20231084b698e5ad46070022c86.png",
-      "soldNum": 21
+      "soldNum": 20
     },
     {
       "date": "2026-12-18",
@@ -299,7 +443,7 @@
       "name": "湖畔大观",
       "salePrice": 10000.0,
       "soldChartImg": "https://img.wufangtong.cn/1a83499eb90f4d06a41b7c1a822c6dad.png",
-      "soldNum": 34
+      "soldNum": 33
     },
     {
       "date": "2026-12-18",
@@ -308,16 +452,7 @@
       "name": "联投燕语光年",
       "salePrice": 15500.0,
       "soldChartImg": "https://img.wufangtong.cn/18beb4e355054bd2b2657f7cb189b266.png",
-      "soldNum": 12
-    },
-    {
-      "date": "2026-12-18",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/d48585ffc3b8442eb9122f2b4e19169f.png",
-      "id": 334502236393549,
-      "name": "云玺1932",
-      "salePrice": 19000.0,
-      "soldChartImg": "https://img.wufangtong.cn/6866ceb356d242f8a3aea4bea13ccc97.png",
-      "soldNum": 2
+      "soldNum": 11
     },
     {
       "date": "2026-12-18",
@@ -326,7 +461,7 @@
       "name": "武汉城建·中央云城",
       "salePrice": 23500.0,
       "soldChartImg": "https://img.wufangtong.cn/8a6eb153f80246a283cf030ad2bf8eaa.png",
-      "soldNum": 55
+      "soldNum": 54
     },
     {
       "date": "2026-12-18",
@@ -344,7 +479,7 @@
       "name": "御璟上城",
       "salePrice": 8000.0,
       "soldChartImg": "https://img.wufangtong.cn/0aef51c763484c199455b7ece5d0fb31.png",
-      "soldNum": 33
+      "soldNum": 31
     },
     {
       "date": "2026-12-18",
@@ -389,7 +524,7 @@
       "name": "招商湖屿天澜",
       "salePrice": 16000.0,
       "soldChartImg": "https://img.wufangtong.cn/8438c48084be46ebbe26b4cd6077649b.png",
-      "soldNum": 162
+      "soldNum": 161
     },
     {
       "date": "2026-12-18",
@@ -425,7 +560,7 @@
       "name": "保利庭瑞阅江台",
       "salePrice": 9050.0,
       "soldChartImg": "https://img.wufangtong.cn/e16b695dabae44dc89e100541abe3cf6.png",
-      "soldNum": 14
+      "soldNum": 12
     },
     {
       "date": "2026-12-18",
@@ -492,15 +627,6 @@
     },
     {
       "date": "2026-12-18",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/8c617b85e50e46838a5910d04dbc7cc9.png",
-      "id": 334501415100492,
-      "name": "首创天阅一江源",
-      "salePrice": 25000.0,
-      "soldChartImg": "https://img.wufangtong.cn/cd1269556b2a46629069415f153730b7.png",
-      "soldNum": 17
-    },
-    {
-      "date": "2026-12-18",
       "douYinSoldChartImg": "https://img.wufangtong.cn/2793558d2bb446d9a891a4ff6b2847bf.png",
       "id": 334501106548825,
       "name": "尚城国际",
@@ -524,7 +650,7 @@
       "name": "花山花锦",
       "salePrice": 13000.0,
       "soldChartImg": "https://img.wufangtong.cn/70f7e447c9f24eae99c0bc0a43456fcf.png",
-      "soldNum": 23
+      "soldNum": 20
     },
     {
       "date": "2026-12-18",
@@ -534,15 +660,6 @@
       "salePrice": 8000.0,
       "soldChartImg": "https://img.wufangtong.cn/c307d69f28074bd9a0eec77fb1932173.png",
       "soldNum": -1
-    },
-    {
-      "date": "2026-12-18",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/a920ca007cb54aa586bbde6159a2345e.png",
-      "id": 334503154651205,
-      "name": "中南云城",
-      "salePrice": 12500.0,
-      "soldChartImg": "https://img.wufangtong.cn/cd1dd2f67b1c46daa6816af96136b718.png",
-      "soldNum": 0
     },
     {
       "date": "2026-12-18",
@@ -560,7 +677,7 @@
       "name": "绿城·桂湖雲翠",
       "salePrice": 23000.0,
       "soldChartImg": "https://img.wufangtong.cn/d5fb49357f16402ea9f3d7db3fc35343.png",
-      "soldNum": 8
+      "soldNum": 7
     },
     {
       "date": "2026-12-18",
@@ -570,15 +687,6 @@
       "salePrice": 26987.0,
       "soldChartImg": "https://img.wufangtong.cn/d62c19e7329544b7aaee66cf3b8e1102.png",
       "soldNum": 7
-    },
-    {
-      "date": "2026-12-17",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/1c54b0c9648645738cf1c27145a72634.png",
-      "id": 795364598689861,
-      "name": "新希望·长粼府",
-      "salePrice": 13000.0,
-      "soldChartImg": "https://img.wufangtong.cn/3595ee15aab34a9c9a1e7d3e3f114923.png",
-      "soldNum": 38
     },
     {
       "date": "2026-12-17",
@@ -605,7 +713,7 @@
       "name": "保利琅誉",
       "salePrice": 19000.0,
       "soldChartImg": "https://img.wufangtong.cn/73e058d95464463fae910423b423d2ee.png",
-      "soldNum": 6
+      "soldNum": 5
     },
     {
       "date": "2026-12-17",
@@ -650,7 +758,7 @@
       "name": "武汉城建天樾",
       "salePrice": 25200.0,
       "soldChartImg": "https://img.wufangtong.cn/9e8d2cabb8974e2aafc3a25831cf1c8c.png",
-      "soldNum": 21
+      "soldNum": 20
     },
     {
       "date": "2026-12-17",
@@ -668,7 +776,7 @@
       "name": "中海寰宇天下",
       "salePrice": 19000.0,
       "soldChartImg": "https://img.wufangtong.cn/3a64cb98896648979abb2ebdfd17572c.png",
-      "soldNum": 15
+      "soldNum": 14
     },
     {
       "date": "2026-12-17",
@@ -686,7 +794,7 @@
       "name": "武汉城建梦湖云著",
       "salePrice": 15000.0,
       "soldChartImg": "https://img.wufangtong.cn/6c5a8e5082864d51ba0227d304281828.png",
-      "soldNum": 10
+      "soldNum": 9
     },
     {
       "date": "2026-12-17",
@@ -695,7 +803,7 @@
       "name": "武汉城建电建滨江云城",
       "salePrice": 13000.0,
       "soldChartImg": "https://img.wufangtong.cn/8629cdcf5b764940afbfcd2bd856e4df.png",
-      "soldNum": 17
+      "soldNum": 16
     },
     {
       "date": "2026-12-17",
@@ -762,30 +870,12 @@
     },
     {
       "date": "2026-12-17",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/637fab37caa3437ba51505c057600433.png",
-      "id": 329239308886097,
-      "name": "保利时光印象",
-      "salePrice": 7800.0,
-      "soldChartImg": "https://img.wufangtong.cn/23e0740c2bd3449fba0f0a43a2f4732f.png",
-      "soldNum": 9
-    },
-    {
-      "date": "2026-12-17",
       "douYinSoldChartImg": "https://img.wufangtong.cn/9b01df3130f14fe2bbdefdac9ce89bd1.png",
       "id": 334520358039660,
       "name": "地铁复兴城",
       "salePrice": 30411.0,
       "soldChartImg": "https://img.wufangtong.cn/ad4b7a6743de4d78a7fdc8c0a2f7c555.png",
       "soldNum": 14
-    },
-    {
-      "date": "2026-12-17",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/7a1d1c7dd40d422bbc86a2c5fbc2e7e1.png",
-      "id": 573644263977036,
-      "name": "天创云和樾",
-      "salePrice": 19000.0,
-      "soldChartImg": "https://img.wufangtong.cn/835af46348fb4ea791e2c0b9414bf036.png",
-      "soldNum": 2
     },
     {
       "date": "2026-12-17",
@@ -803,7 +893,7 @@
       "name": "德信时光之宸",
       "salePrice": 8500.0,
       "soldChartImg": "https://img.wufangtong.cn/b8120a67a67049a6adbea8fc00c6ab41.png",
-      "soldNum": 19
+      "soldNum": 16
     },
     {
       "date": "2026-12-17",
@@ -812,16 +902,7 @@
       "name": "武汉城建天汇龙城",
       "salePrice": 7500.0,
       "soldChartImg": "https://img.wufangtong.cn/b1ce1be6a17f43f4aec48e833eff42f8.png",
-      "soldNum": 22
-    },
-    {
-      "date": "2026-12-17",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/1284d70de14040a18c710dd5cc008a26.png",
-      "id": 334501415100506,
-      "name": "金融街金悦府",
-      "salePrice": 12000.0,
-      "soldChartImg": "https://img.wufangtong.cn/0fd05de58917405baafe9f23141485a5.png",
-      "soldNum": 22
+      "soldNum": 21
     },
     {
       "date": "2026-12-17",
@@ -843,15 +924,6 @@
     },
     {
       "date": "2026-12-17",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/9d6a6bf185c841ce8bd53ec6a106a930.png",
-      "id": 334503202558026,
-      "name": "融创光谷壹号院",
-      "salePrice": 18500.0,
-      "soldChartImg": "https://img.wufangtong.cn/526abafb0e7048c9b2465bec3caa5234.png",
-      "soldNum": 23
-    },
-    {
-      "date": "2026-12-17",
       "douYinSoldChartImg": "https://img.wufangtong.cn/9ff3ad18263547e9949bc516d30a46f4.png",
       "id": 356580278653004,
       "name": "城投南山长投·领峯",
@@ -866,7 +938,7 @@
       "name": "绿城华生桂语朝阳",
       "salePrice": 9000.0,
       "soldChartImg": "https://img.wufangtong.cn/e6202b87fe8742f592939420fe025869.png",
-      "soldNum": 13
+      "soldNum": 12
     },
     {
       "date": "2026-12-17",
@@ -902,7 +974,7 @@
       "name": "光谷润璟",
       "salePrice": 22342.0,
       "soldChartImg": "https://img.wufangtong.cn/1735ac12e99448f5ae76556ec7c2c43b.png",
-      "soldNum": 66
+      "soldNum": 65
     },
     {
       "date": "2026-12-16",
@@ -947,7 +1019,7 @@
       "name": "国博城·清樾水岸",
       "salePrice": 11700.0,
       "soldChartImg": "https://img.wufangtong.cn/03163d7f62f64b388e97489927a952ea.png",
-      "soldNum": 40
+      "soldNum": 39
     },
     {
       "date": "2026-12-16",
@@ -965,7 +1037,7 @@
       "name": "华发外滩玺",
       "salePrice": 38000.0,
       "soldChartImg": "https://img.wufangtong.cn/b8e45f84bf55405ab8caaec32b12b0a4.png",
-      "soldNum": 24
+      "soldNum": 23
     },
     {
       "date": "2026-12-16",
@@ -974,7 +1046,7 @@
       "name": "硚口城建文澜序",
       "salePrice": 14000.0,
       "soldChartImg": "https://img.wufangtong.cn/31f45b063ee74d41a3fb4a871b04d697.png",
-      "soldNum": 12
+      "soldNum": 9
     },
     {
       "date": "2026-12-16",
@@ -1019,7 +1091,7 @@
       "name": "绿城·桂语江南",
       "salePrice": 22000.0,
       "soldChartImg": "https://img.wufangtong.cn/d7056e7adf8449f29aa3ab51435d3785.png",
-      "soldNum": 38
+      "soldNum": 35
     },
     {
       "date": "2026-12-16",
@@ -1100,7 +1172,7 @@
       "name": "BFC复星外滩中心·御江廷",
       "salePrice": 30000.0,
       "soldChartImg": "https://img.wufangtong.cn/db357397b9b64b7591521bf45203260b.png",
-      "soldNum": 5
+      "soldNum": 6
     },
     {
       "date": "2026-12-16",
@@ -1110,15 +1182,6 @@
       "salePrice": 7500.0,
       "soldChartImg": "https://img.wufangtong.cn/9cd05ec2246544478685ea05630ca45d.png",
       "soldNum": 8
-    },
-    {
-      "date": "2026-12-16",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/9c44d18e4f4e4f7a9874e6f2f7eace0a.png",
-      "id": 334503250387027,
-      "name": "都市径水澜苑",
-      "salePrice": 6000.0,
-      "soldChartImg": "https://img.wufangtong.cn/3cd104dd65ad464b856c3cfb57525902.png",
-      "soldNum": 5
     },
     {
       "date": "2026-12-16",
@@ -1199,7 +1262,7 @@
       "name": "武汉城建·雲栖湖岸",
       "salePrice": 13500.0,
       "soldChartImg": "https://img.wufangtong.cn/a3bf549b49474a5f8bbdaaa7efa4645c.png",
-      "soldNum": 36
+      "soldNum": 34
     },
     {
       "date": "2026-12-16",
@@ -1235,7 +1298,7 @@
       "name": "大华·锦绣年华",
       "salePrice": 16500.0,
       "soldChartImg": "https://img.wufangtong.cn/0d91eefa352745fda3a23e8e65eaa463.png",
-      "soldNum": 23
+      "soldNum": 22
     },
     {
       "date": "2026-12-15",
@@ -1271,7 +1334,7 @@
       "name": "通派龙湖·江上云启",
       "salePrice": 25000.0,
       "soldChartImg": "https://img.wufangtong.cn/5476a7b9eb6d41d5834836866b352581.png",
-      "soldNum": 7
+      "soldNum": 8
     },
     {
       "date": "2026-12-15",
@@ -1298,7 +1361,7 @@
       "name": "武汉城建·启元",
       "salePrice": 23000.0,
       "soldChartImg": "https://img.wufangtong.cn/3647119efc9f43f5b7d23c7018b498a6.png",
-      "soldNum": 9
+      "soldNum": 8
     },
     {
       "date": "2026-12-15",
@@ -1325,7 +1388,7 @@
       "name": "信达新外滩",
       "salePrice": 22000.0,
       "soldChartImg": "https://img.wufangtong.cn/e7ee64643d584b3f8883b1d4de13a4d8.png",
-      "soldNum": 6
+      "soldNum": 4
     },
     {
       "date": "2026-12-15",
@@ -1352,7 +1415,7 @@
       "name": "海天幸福天地和悦",
       "salePrice": 8500.0,
       "soldChartImg": "https://img.wufangtong.cn/6bc89b563e4a446a83c8402dd63912fe.png",
-      "soldNum": 16
+      "soldNum": 15
     },
     {
       "date": "2026-12-15",
@@ -1416,15 +1479,6 @@
       "salePrice": 8500.0,
       "soldChartImg": "https://img.wufangtong.cn/ecce3070dd914c468727d5be35a529ef.png",
       "soldNum": 2
-    },
-    {
-      "date": "2026-12-15",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/031028ae9b684ea790d19e6fa66127a0.png",
-      "id": 329239308890197,
-      "name": "中国铁建知语1901",
-      "salePrice": 4480.0,
-      "soldChartImg": "https://img.wufangtong.cn/88ab8a60b6804e3b9c74554c52720f48.png",
-      "soldNum": 58
     },
     {
       "date": "2026-12-15",
@@ -1496,7 +1550,7 @@
       "name": "光谷地产华壹公馆",
       "salePrice": 10500.0,
       "soldChartImg": "https://img.wufangtong.cn/a91e71af02174e8fb201d3596b99f31f.png",
-      "soldNum": 11
+      "soldNum": 10
     },
     {
       "date": "2026-12-14",
@@ -1514,7 +1568,7 @@
       "name": "绿城云墅",
       "salePrice": 19000.0,
       "soldChartImg": "https://img.wufangtong.cn/d233f495cab6461cae74276f8077ce45.png",
-      "soldNum": 33
+      "soldNum": 32
     },
     {
       "date": "2026-12-14",
@@ -1523,7 +1577,7 @@
       "name": "联发光合新澍",
       "salePrice": 18876.0,
       "soldChartImg": "https://img.wufangtong.cn/0bc1ca8a4c024a0e8f091ff061755df7.png",
-      "soldNum": 14
+      "soldNum": 13
     },
     {
       "date": "2026-12-14",
@@ -1568,7 +1622,7 @@
       "name": "金辉世界城",
       "salePrice": 8000.0,
       "soldChartImg": "https://img.wufangtong.cn/8dde725e4ab5403d85d17a8e7e172017.png",
-      "soldNum": 15
+      "soldNum": 12
     },
     {
       "date": "2026-12-14",
@@ -1604,7 +1658,7 @@
       "name": "能建青誉府",
       "salePrice": 16500.0,
       "soldChartImg": "https://img.wufangtong.cn/c340fb811455498a9de514bf59ff2d76.png",
-      "soldNum": 11
+      "soldNum": 9
     },
     {
       "date": "2026-12-13",
@@ -1613,7 +1667,7 @@
       "name": "联投悦西湖",
       "salePrice": 10000.0,
       "soldChartImg": "https://img.wufangtong.cn/a16d1c72d4e140f58073e065ade286f1.png",
-      "soldNum": 16
+      "soldNum": 14
     },
     {
       "date": "2026-12-13",
@@ -1649,15 +1703,6 @@
       "name": "西北湖壹号御玺湾",
       "salePrice": 35000.0,
       "soldChartImg": "https://img.wufangtong.cn/7d88bbc73b914b0b959986bcf6fcded1.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-12-13",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/ef4105edce4e465380a60f6125faa057.png",
-      "id": 334520358039662,
-      "name": "中国铁建知语城",
-      "salePrice": 9426.0,
-      "soldChartImg": "https://img.wufangtong.cn/a76b8514b1f84e0485655dc21654e0c0.png",
       "soldNum": 0
     },
     {
@@ -1730,7 +1775,7 @@
       "name": "湖北文旅·绿城·青雅书院",
       "salePrice": 17000.0,
       "soldChartImg": "https://img.wufangtong.cn/5384685364b347639c724c510d254803.png",
-      "soldNum": 8
+      "soldNum": 7
     },
     {
       "date": "2026-12-12",
@@ -1757,7 +1802,7 @@
       "name": "城投联投誉江南",
       "salePrice": 15000.0,
       "soldChartImg": "https://img.wufangtong.cn/61afa3231267445183a302d1af0151b8.png",
-      "soldNum": 13
+      "soldNum": 9
     },
     {
       "date": "2026-12-12",
@@ -1811,7 +1856,7 @@
       "name": "海林康桥官邸",
       "salePrice": 5200.0,
       "soldChartImg": "https://img.wufangtong.cn/2d76f57c168342eb98fce88d83a98a60.png",
-      "soldNum": 0
+      "soldNum": 2
     },
     {
       "date": "2026-12-12",
@@ -1829,7 +1874,7 @@
       "name": "武汉城建龙樾上城",
       "salePrice": 7100.0,
       "soldChartImg": "https://img.wufangtong.cn/46a2f89ff5124534a368e2294bf15928.png",
-      "soldNum": 5
+      "soldNum": 4
     },
     {
       "date": "2026-12-12",
@@ -1875,15 +1920,6 @@
       "salePrice": 19000.0,
       "soldChartImg": "https://img.wufangtong.cn/3cb0856d9eea4ebb97ba377f3dfa101b.png",
       "soldNum": 1
-    },
-    {
-      "date": "2026-12-12",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/1b02c50e35cf41d0b26a53c0248a07c9.png",
-      "id": 334501106548818,
-      "name": "华发公园首府",
-      "salePrice": 32000.0,
-      "soldChartImg": "https://img.wufangtong.cn/269712140a4541c1be98b45b721ef65e.png",
-      "soldNum": 48
     },
     {
       "date": "2026-12-12",
@@ -1955,7 +1991,7 @@
       "name": "佳兆业浣溪璞园",
       "salePrice": 9000.0,
       "soldChartImg": "https://img.wufangtong.cn/c583142926bc460f9c3bcdf032907784.png",
-      "soldNum": 45
+      "soldNum": 50
     },
     {
       "date": "2026-12-11",
@@ -1973,7 +2009,7 @@
       "name": "临空投金地如院",
       "salePrice": 12000.0,
       "soldChartImg": "https://img.wufangtong.cn/ed0cae67b916476d8db437d0edc5b6c3.png",
-      "soldNum": 80
+      "soldNum": 81
     },
     {
       "date": "2026-12-11",
@@ -2022,15 +2058,6 @@
     },
     {
       "date": "2026-12-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/5af16ad2ca8043ba8c708be2dab8f21e.png",
-      "id": 334503154651206,
-      "name": "山海观",
-      "salePrice": 7000.0,
-      "soldChartImg": "https://img.wufangtong.cn/65bd86151dfc487386b9d5682a7c81f4.png",
-      "soldNum": 17
-    },
-    {
-      "date": "2026-12-11",
       "douYinSoldChartImg": "https://img.wufangtong.cn/bbdd6c7a3d5c45b7a45409ce2acad8ba.png",
       "id": 329239308881989,
       "name": "中建大公馆",
@@ -2063,7 +2090,7 @@
       "name": "华发未来城",
       "salePrice": 6174.0,
       "soldChartImg": "https://img.wufangtong.cn/1bc7b76a648749bba99c8f90e25bec4f.png",
-      "soldNum": 7
+      "soldNum": 3
     },
     {
       "date": "2026-12-10",
@@ -2081,7 +2108,7 @@
       "name": "国铁城投国樾滨江",
       "salePrice": 30000.0,
       "soldChartImg": "https://img.wufangtong.cn/44cdba61e1ac47b2b7cb54f842bf56f1.png",
-      "soldNum": 1
+      "soldNum": 2
     },
     {
       "date": "2026-12-10",
@@ -2090,15 +2117,6 @@
       "name": "平安璟园",
       "salePrice": 13500.0,
       "soldChartImg": "https://img.wufangtong.cn/33f0be4247044d6e8886f9f2a022aeef.png",
-      "soldNum": 2
-    },
-    {
-      "date": "2026-12-10",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/6e8832559d5d4506ae443b8658bbf1ac.png",
-      "id": 334503202562143,
-      "name": "交投华园",
-      "salePrice": 13000.0,
-      "soldChartImg": "https://img.wufangtong.cn/bbc4e08ed3a14fd4abc112f8036c25f5.png",
       "soldNum": 2
     },
     {
@@ -2315,7 +2333,7 @@
       "name": "武汉城建白沙嘉序",
       "salePrice": 13800.0,
       "soldChartImg": "https://img.wufangtong.cn/97d25e27c7a6400b8dd1a632e5be0b45.png",
-      "soldNum": 92
+      "soldNum": 77
     },
     {
       "date": "2026-12-06",
@@ -2468,7 +2486,7 @@
       "name": "城发新天雅集",
       "salePrice": 12500.0,
       "soldChartImg": "https://img.wufangtong.cn/b10ae9e21c5144339ddc947563e74c9f.png",
-      "soldNum": 5
+      "soldNum": 3
     },
     {
       "date": "2026-12-04",
@@ -2558,7 +2576,7 @@
       "name": "湾郡北岸公馆",
       "salePrice": 24500.0,
       "soldChartImg": "https://img.wufangtong.cn/a94b8d17d6eb46f4ae2a94ce83907917.png",
-      "soldNum": 3
+      "soldNum": 2
     },
     {
       "date": "2026-12-04",
@@ -2567,7 +2585,7 @@
       "name": "新港临江汇",
       "salePrice": 14500.0,
       "soldChartImg": "https://img.wufangtong.cn/fccfd6e358ed4e96aea1fa3ed2cb0645.png",
-      "soldNum": 5
+      "soldNum": 4
     },
     {
       "date": "2026-12-03",
@@ -3044,7 +3062,7 @@
       "name": "武汉城建汉阳印象",
       "salePrice": 18000.0,
       "soldChartImg": "https://img.wufangtong.cn/58cd3a28c8df4962beda690850043363.png",
-      "soldNum": 6
+      "soldNum": 5
     },
     {
       "date": "2026-11-24",
@@ -3053,7 +3071,7 @@
       "name": "光谷中央公园",
       "salePrice": 19000.0,
       "soldChartImg": "https://img.wufangtong.cn/d709e16950cf41cb95b12946c0035660.png",
-      "soldNum": 3
+      "soldNum": 2
     },
     {
       "date": "2026-11-24",
@@ -3072,15 +3090,6 @@
       "salePrice": 8000.0,
       "soldChartImg": "https://img.wufangtong.cn/0493eb651bad42469845f582c02c639d.png",
       "soldNum": 1
-    },
-    {
-      "date": "2026-11-21",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/1001fe2361dc4cfaacd0dd5a25c1c49c.png",
-      "id": 334502133780588,
-      "name": "弘阳印月府",
-      "salePrice": 18300.0,
-      "soldChartImg": "https://img.wufangtong.cn/00040d43af7048a588aea3a45b5bd32d.png",
-      "soldNum": 0
     },
     {
       "date": "2026-11-21",
@@ -3107,7 +3116,7 @@
       "name": "绿城湖畔雲庐",
       "salePrice": 54095.0,
       "soldChartImg": "https://img.wufangtong.cn/e55d932351644d2d9f2fcbfb950be757.png",
-      "soldNum": 2
+      "soldNum": 0
     },
     {
       "date": "2026-11-21",
@@ -3116,7 +3125,7 @@
       "name": "和雅东方",
       "salePrice": 8600.0,
       "soldChartImg": "https://img.wufangtong.cn/2f472f94329e4ee4ad9ffc426b583d22.png",
-      "soldNum": 1
+      "soldNum": 0
     },
     {
       "date": "2026-11-20",
@@ -3179,7 +3188,7 @@
       "name": "东兴华庭",
       "salePrice": 13300.0,
       "soldChartImg": "https://img.wufangtong.cn/f8212f9be2364fe59708497848455011.png",
-      "soldNum": 6
+      "soldNum": 0
     },
     {
       "date": "2026-11-19",
@@ -3431,60 +3440,6 @@
       "name": "武汉卓越城",
       "salePrice": 7000.0,
       "soldChartImg": "https://img.wufangtong.cn/0deca4a2aee6404280f960f9d1bef873.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/cd2e2c7f50814bad9386e4c4d03b5d56.png",
-      "id": 334503250387038,
-      "name": "悦湖明珠",
-      "salePrice": 6000.0,
-      "soldChartImg": "https://img.wufangtong.cn/61fd12df530547b58f388340689edf2f.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/647f5f31ce7d4593809d8451b99e13ce.png",
-      "id": 557371475587149,
-      "name": "梧桐里",
-      "salePrice": 21000.0,
-      "soldChartImg": "https://img.wufangtong.cn/ac40a6ce34374a5eb432abbec18319c4.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/9af1b99d324041f2bcbd77bc32ba862c.png",
-      "id": 387165697531980,
-      "name": "保利锦上",
-      "salePrice": 17500.0,
-      "soldChartImg": "https://img.wufangtong.cn/4865c7a1116b497ebdca7bf4895f0315.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/d013a3187baa45d68886df04bc589a2f.png",
-      "id": 334503227465815,
-      "name": "美好香域花境",
-      "salePrice": 14333.0,
-      "soldChartImg": "https://img.wufangtong.cn/3865bd1adfb041d7a379aeab2debc549.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/b4bd118575a14378bf429ad874e7bbdd.png",
-      "id": 334530243706981,
-      "name": "万丰丰泽园",
-      "salePrice": 11600.0,
-      "soldChartImg": "https://img.wufangtong.cn/6429b56243b64a6eb32f58e438fd83e6.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-11",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/493b3941433746cda225549ee228175a.png",
-      "id": 334503202562144,
-      "name": "远洋长江樽",
-      "salePrice": 42500.0,
-      "soldChartImg": "https://img.wufangtong.cn/cfed519b0421425194cdf9e36ec294f9.png",
       "soldNum": 0
     }
   ]
