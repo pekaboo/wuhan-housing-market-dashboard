@@ -1,8 +1,8 @@
 {
-  "count": 377,
-  "enrichmentUpdatedAt": "2026-12-20 13:48:46",
-  "generatedAt": "2026-12-20 13:48:48",
-  "listUpdatedAt": "2026-12-20 13:48:48",
+  "count": 373,
+  "enrichmentUpdatedAt": "2026-12-21 12:31:38",
+  "generatedAt": "2026-12-21 12:31:39",
+  "listUpdatedAt": "2026-12-21 12:31:39",
   "projects": [
     {
       "date": "2026-12-19",
@@ -3359,42 +3359,6 @@
       "name": "车都春台里",
       "salePrice": 6500.0,
       "soldChartImg": "https://img.wufangtong.cn/ca1f595027aa4ab19bd67567c334d4d0.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-13",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/3aad8f2f0705461496cd7bc15d231f5f.png",
-      "id": 690442256502853,
-      "name": "台北央玺",
-      "salePrice": 28000.0,
-      "soldChartImg": "https://img.wufangtong.cn/5eee5a4cc0074a28bfab555ed4af11f7.png",
-      "soldNum": 1
-    },
-    {
-      "date": "2026-11-13",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/f6c1f407bbe542e6b204dbe3b7a7e949.png",
-      "id": 334503154655320,
-      "name": "卧龙万诚府",
-      "salePrice": 10500.0,
-      "soldChartImg": "https://img.wufangtong.cn/27f386597d1c4bdd973ce0f934f78151.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-13",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/a8df172a28514aaeb72dd71f1de7d7e7.png",
-      "id": 334501415100491,
-      "name": "朗诗熙华府",
-      "salePrice": 18000.0,
-      "soldChartImg": "https://img.wufangtong.cn/acf6142e77d14a848f3b1a32e8b693dc.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-13",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/603fe78d8f2042228e994f74e44f19f6.png",
-      "id": 334503227465814,
-      "name": "武汉诺德逸都",
-      "salePrice": 5500.0,
-      "soldChartImg": "https://img.wufangtong.cn/50b0428b48f64794a24cf7b69d63d0d9.png",
       "soldNum": 0
     }
   ]
