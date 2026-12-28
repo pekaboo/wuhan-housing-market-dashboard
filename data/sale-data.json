@@ -1,8 +1,8 @@
 {
-  "count": 383,
-  "enrichmentUpdatedAt": "2026-12-27 14:46:00",
-  "generatedAt": "2026-12-27 14:46:01",
-  "listUpdatedAt": "2026-12-27 14:46:01",
+  "count": 378,
+  "enrichmentUpdatedAt": "2026-12-28 13:13:07",
+  "generatedAt": "2026-12-28 13:13:08",
+  "listUpdatedAt": "2026-12-28 13:13:08",
   "projects": [
     {
       "date": "2026-12-26",
@@ -3404,51 +3404,6 @@
       "name": "和雅东方",
       "salePrice": 8600.0,
       "soldChartImg": "https://img.wufangtong.cn/2f472f94329e4ee4ad9ffc426b583d22.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-20",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/844ba1c0265f42d9a9e5c96dd53d9621.png",
-      "id": 334503273410634,
-      "name": "金川纯水岸",
-      "salePrice": 7100.0,
-      "soldChartImg": "https://img.wufangtong.cn/b5f8488a9e6c45a68213755bdb71c29e.png",
-      "soldNum": -1
-    },
-    {
-      "date": "2026-11-20",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/9ae6a6e52e214605b915bd9451efbdb7.png",
-      "id": 334530100289647,
-      "name": "彩云理想城",
-      "salePrice": 8960.0,
-      "soldChartImg": "https://img.wufangtong.cn/c3cee7281747425c9d429fe1eb70415e.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-20",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/1b26d8e059ca46428e6c6ee527d4c61c.png",
-      "id": 329239308886094,
-      "name": "武汉城建万科万维天地",
-      "salePrice": 22000.0,
-      "soldChartImg": "https://img.wufangtong.cn/4adcf3f40c6b4ac3b7d060ea1520b2bd.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-20",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/fac5d8a366f94a3a9fdeb118318cbffe.png",
-      "id": 334501415104581,
-      "name": "武汉星河湾",
-      "salePrice": 30000.0,
-      "soldChartImg": "https://img.wufangtong.cn/3a3a8eb924da48d5be0f5cd77023df64.png",
-      "soldNum": 0
-    },
-    {
-      "date": "2026-11-20",
-      "douYinSoldChartImg": "https://img.wufangtong.cn/e0a1dc0a778b4f2c9a943d276c2d57b0.png",
-      "id": 334501106548843,
-      "name": "万科金域光年",
-      "salePrice": 8500.0,
-      "soldChartImg": "https://img.wufangtong.cn/f4a671e187164c8fbf69f2af0d12a9c1.png",
       "soldNum": 0
     }
   ]
