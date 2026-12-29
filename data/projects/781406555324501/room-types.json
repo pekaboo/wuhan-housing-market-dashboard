@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 15:37:29",
+  "generatedAt": "2026-12-29 14:19:27",
   "projectId": 781406555324501,
   "status": "complete",
   "types": [
@@ -74,11 +74,11 @@
     },
     {
       "area": 143.0,
-      "availableRoomNum": 21,
+      "availableRoomNum": 17,
       "buildList": [
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 12,
+          "availableRoomNum": 8,
           "buildId": 820501215252552,
           "buildName": "新建居住、防护绿地项目（光霞村K6地块）（变更）9",
           "buildShortName": "9#",
@@ -89,7 +89,7 @@
           "floorTotal": 15,
           "oldUnitName": "1",
           "roomTotal": 28,
-          "soldNum": 16,
+          "soldNum": 20,
           "unitId": 0,
           "unitName": "1"
         },
