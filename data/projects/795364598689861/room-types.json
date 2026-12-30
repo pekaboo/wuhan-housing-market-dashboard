@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29 15:50:16",
+  "generatedAt": "2026-12-30 13:25:21",
   "projectId": 795364598689861,
   "status": "complete",
   "types": [
     {
       "area": 133.0,
-      "availableRoomNum": 19,
+      "availableRoomNum": 18,
       "buildList": [
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 19,
+          "availableRoomNum": 18,
           "buildId": 312481879474257,
           "buildName": "武汉经开23R2项目（二期）变更3",
           "buildShortName": "3#",
@@ -20,7 +20,7 @@
           "floorTotal": 31,
           "oldUnitName": "1",
           "roomTotal": 60,
-          "soldNum": 41,
+          "soldNum": 42,
           "unitId": 0,
           "unitName": "1"
         }
@@ -34,7 +34,7 @@
     },
     {
       "area": 107.0,
-      "availableRoomNum": 23,
+      "availableRoomNum": 21,
       "buildList": [
         {
           "abnormalRoomNum": 0,
@@ -55,7 +55,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 22,
+          "availableRoomNum": 20,
           "buildId": 312481879474255,
           "buildName": "武汉经开23R2项目（二期）变更1",
           "buildShortName": "1#",
@@ -66,7 +66,7 @@
           "floorTotal": 32,
           "oldUnitName": "2",
           "roomTotal": 31,
-          "soldNum": 9,
+          "soldNum": 11,
           "unitId": 0,
           "unitName": "2"
         },
@@ -194,7 +194,7 @@
     },
     {
       "area": 97.0,
-      "availableRoomNum": 85,
+      "availableRoomNum": 84,
       "buildList": [
         {
           "abnormalRoomNum": 0,
@@ -266,7 +266,7 @@
         },
         {
           "abnormalRoomNum": 0,
-          "availableRoomNum": 27,
+          "availableRoomNum": 26,
           "buildId": 867217749516549,
           "buildName": "武汉经开23R2项目（二期）变更4",
           "buildShortName": "4#",
@@ -277,7 +277,7 @@
           "floorTotal": 17,
           "oldUnitName": "2",
           "roomTotal": 32,
-          "soldNum": 5,
+          "soldNum": 6,
           "unitId": 0,
           "unitName": "2"
         },
